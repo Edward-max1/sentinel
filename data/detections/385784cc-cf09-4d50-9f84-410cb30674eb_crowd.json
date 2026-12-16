@@ -1,0 +1,1271 @@
+{
+    "video_id": "385784cc-cf09-4d50-9f84-410cb30674eb",
+    "analysis_type": "frame_based_crowd_analysis",
+    "frames_analysed": 126,
+    "total_person_detections": 223,
+    "maximum_people_detected_in_one_frame": 8,
+    "average_people_detected_per_frame": 1.77,
+    "crowd_level_frame_counts": {
+        "low": 106,
+        "moderate": 20
+    },
+    "significant_crowd_changes": [
+        {
+            "timestamp_seconds": 14.0,
+            "previous_count": 7,
+            "current_count": 0,
+            "change": -7,
+            "indicator": "significant_decrease",
+            "description": "The number of detected people changed significantly between sampled frames.",
+            "review_required": true
+        },
+        {
+            "timestamp_seconds": 16.0,
+            "previous_count": 2,
+            "current_count": 8,
+            "change": 6,
+            "indicator": "significant_increase",
+            "description": "The number of detected people changed significantly between sampled frames.",
+            "review_required": true
+        },
+        {
+            "timestamp_seconds": 21.0,
+            "previous_count": 7,
+            "current_count": 1,
+            "change": -6,
+            "indicator": "significant_decrease",
+            "description": "The number of detected people changed significantly between sampled frames.",
+            "review_required": true
+        },
+        {
+            "timestamp_seconds": 77.0,
+            "previous_count": 7,
+            "current_count": 0,
+            "change": -7,
+            "indicator": "significant_decrease",
+            "description": "The number of detected people changed significantly between sampled frames.",
+            "review_required": true
+        },
+        {
+            "timestamp_seconds": 79.0,
+            "previous_count": 2,
+            "current_count": 7,
+            "change": 5,
+            "indicator": "significant_increase",
+            "description": "The number of detected people changed significantly between sampled frames.",
+            "review_required": true
+        },
+        {
+            "timestamp_seconds": 84.0,
+            "previous_count": 8,
+            "current_count": 1,
+            "change": -7,
+            "indicator": "significant_decrease",
+            "description": "The number of detected people changed significantly between sampled frames.",
+            "review_required": true
+        }
+    ],
+    "crowd_change_count": 6,
+    "settings": {
+        "low_crowd_max_people": 5,
+        "moderate_crowd_max_people": 15,
+        "significant_count_change": 5
+    },
+    "frame_results": [
+        {
+            "timestamp_seconds": 0.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 1.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 2.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 3.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 4.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 5.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 6.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 7.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 8.0,
+            "people_detected": 3,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 17.13,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 9.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 24.75,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 10.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 24.93,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 11.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 25.06,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 12.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 25.17,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 13.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 25.28,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 14.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": [
+                {
+                    "timestamp_seconds": 14.0,
+                    "previous_count": 7,
+                    "current_count": 0,
+                    "change": -7,
+                    "indicator": "significant_decrease",
+                    "description": "The number of detected people changed significantly between sampled frames.",
+                    "review_required": true
+                }
+            ]
+        },
+        {
+            "timestamp_seconds": 15.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.89,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 16.0,
+            "people_detected": 8,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.74,
+            "indicators": [
+                {
+                    "timestamp_seconds": 16.0,
+                    "previous_count": 2,
+                    "current_count": 8,
+                    "change": 6,
+                    "indicator": "significant_increase",
+                    "description": "The number of detected people changed significantly between sampled frames.",
+                    "review_required": true
+                }
+            ]
+        },
+        {
+            "timestamp_seconds": 17.0,
+            "people_detected": 8,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.72,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 18.0,
+            "people_detected": 8,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.73,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 19.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 20.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.02,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 21.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 5.42,
+            "indicators": [
+                {
+                    "timestamp_seconds": 21.0,
+                    "previous_count": 7,
+                    "current_count": 1,
+                    "change": -6,
+                    "indicator": "significant_decrease",
+                    "description": "The number of detected people changed significantly between sampled frames.",
+                    "review_required": true
+                }
+            ]
+        },
+        {
+            "timestamp_seconds": 22.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.19,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 23.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.27,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 24.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.43,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 25.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.64,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 26.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.85,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 27.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 7.05,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 28.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 3.2,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 29.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 30.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 31.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 32.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 33.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 34.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 35.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 36.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 37.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.72,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 38.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.72,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 39.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.72,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 40.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.72,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 41.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.72,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 42.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 43.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 44.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 45.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 46.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 47.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 48.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 49.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 50.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 51.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 52.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 53.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 54.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 55.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 56.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 57.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.82,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 58.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.8,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 59.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.8,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 60.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.8,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 61.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.8,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 62.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.8,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 63.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.81,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 64.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 65.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.73,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 66.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 67.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 68.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 69.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 70.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 71.0,
+            "people_detected": 4,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 26.96,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 72.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 32.13,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 73.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 31.74,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 74.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 31.38,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 75.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 30.97,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 76.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 30.58,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 77.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": [
+                {
+                    "timestamp_seconds": 77.0,
+                    "previous_count": 7,
+                    "current_count": 0,
+                    "change": -7,
+                    "indicator": "significant_decrease",
+                    "description": "The number of detected people changed significantly between sampled frames.",
+                    "review_required": true
+                }
+            ]
+        },
+        {
+            "timestamp_seconds": 78.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 1.89,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 79.0,
+            "people_detected": 7,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.0,
+            "indicators": [
+                {
+                    "timestamp_seconds": 79.0,
+                    "previous_count": 2,
+                    "current_count": 7,
+                    "change": 5,
+                    "indicator": "significant_increase",
+                    "description": "The number of detected people changed significantly between sampled frames.",
+                    "review_required": true
+                }
+            ]
+        },
+        {
+            "timestamp_seconds": 80.0,
+            "people_detected": 8,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.23,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 81.0,
+            "people_detected": 8,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.24,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 82.0,
+            "people_detected": 8,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.26,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 83.0,
+            "people_detected": 8,
+            "crowd_level": "moderate",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 6.28,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 84.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 7.26,
+            "indicators": [
+                {
+                    "timestamp_seconds": 84.0,
+                    "previous_count": 8,
+                    "current_count": 1,
+                    "change": -7,
+                    "indicator": "significant_decrease",
+                    "description": "The number of detected people changed significantly between sampled frames.",
+                    "review_required": true
+                }
+            ]
+        },
+        {
+            "timestamp_seconds": 85.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 7.53,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 86.0,
+            "people_detected": 3,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 8.24,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 87.0,
+            "people_detected": 3,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 8.29,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 88.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 7.58,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 89.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 7.67,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 90.0,
+            "people_detected": 2,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 7.81,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 91.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 3.58,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 92.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 93.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 94.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 95.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 96.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 97.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 98.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 99.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 100.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.71,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 101.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.71,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 102.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.71,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 103.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.71,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 104.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.71,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 105.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 106.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 107.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 108.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 109.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 110.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 111.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 112.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 113.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 114.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 115.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 116.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 117.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 118.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 119.0,
+            "people_detected": 0,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 0.0,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 120.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.76,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 121.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.76,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 122.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.76,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 123.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.76,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 124.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.76,
+            "indicators": []
+        },
+        {
+            "timestamp_seconds": 125.0,
+            "people_detected": 1,
+            "crowd_level": "low",
+            "frame_width": 1920,
+            "frame_height": 1080,
+            "bounding_box_occupancy_percentage": 10.77,
+            "indicators": []
+        }
+    ],
+    "important_note": "People counts are detections per frame, not unique individuals. Bounding-box occupancy is an approximate image-space measurement, not a physical crowd-density measurement. Crowd levels must be calibrated for each camera scene."
+}

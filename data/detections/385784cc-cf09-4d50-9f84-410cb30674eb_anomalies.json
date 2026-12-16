@@ -1,0 +1,40 @@
+{
+    "video_id": "385784cc-cf09-4d50-9f84-410cb30674eb",
+    "analysis_type": "movement_anomaly_detection",
+    "total_anomalies": 2,
+    "anomaly_type_counts": {
+        "sudden_acceleration": 2
+    },
+    "repeated_anomaly_tracks": [],
+    "anomalies": [
+        {
+            "track_id": 2,
+            "anomaly_type": "sudden_acceleration",
+            "timestamp_seconds": 28.0,
+            "description": "The tracked object showed a sudden increase in movement speed.",
+            "source": "behaviour_analysis",
+            "review_required": true,
+            "measured_value": 51.55,
+            "threshold": 40.0,
+            "threshold_exceeded": true
+        },
+        {
+            "track_id": 19,
+            "anomaly_type": "sudden_acceleration",
+            "timestamp_seconds": 91.0,
+            "description": "The tracked object showed a sudden increase in movement speed.",
+            "source": "behaviour_analysis",
+            "review_required": true,
+            "measured_value": 51.26,
+            "threshold": 40.0,
+            "threshold_exceeded": true
+        }
+    ],
+    "settings": {
+        "high_speed_threshold_pixels_per_second": 80.0,
+        "high_acceleration_threshold": 40.0,
+        "long_observation_gap_seconds": 5.0,
+        "repeated_anomaly_threshold": 2
+    },
+    "important_note": "Anomalies indicate unusual or incomplete observations, not criminal activity or confirmed threats."
+}

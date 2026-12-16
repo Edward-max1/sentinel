@@ -1,0 +1,3395 @@
+{
+    "video_id": "385784cc-cf09-4d50-9f84-410cb30674eb",
+    "model": "yolo11n.pt",
+    "processing_device": "cpu",
+    "frames_requested": 126,
+    "frames_processed": 126,
+    "frames_failed": 0,
+    "total_detections": 260,
+    "object_frequency": {
+        "person": 260
+    },
+    "detections": [
+        {
+            "frame": "frame_000001.jpg",
+            "timestamp_frame_index": 1,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3933,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.64,
+                "x2": 827.15,
+                "y2": 694.17
+            }
+        },
+        {
+            "frame": "frame_000002.jpg",
+            "timestamp_frame_index": 2,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3933,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.69,
+                "x2": 827.3,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000003.jpg",
+            "timestamp_frame_index": 3,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3931,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.68,
+                "x2": 827.31,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000004.jpg",
+            "timestamp_frame_index": 4,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3933,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.69,
+                "x2": 827.3,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000005.jpg",
+            "timestamp_frame_index": 5,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3933,
+            "bounding_box": {
+                "x1": 686.86,
+                "y1": 436.67,
+                "x2": 827.32,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000006.jpg",
+            "timestamp_frame_index": 6,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3933,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.66,
+                "x2": 827.18,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000007.jpg",
+            "timestamp_frame_index": 7,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3934,
+            "bounding_box": {
+                "x1": 686.86,
+                "y1": 436.66,
+                "x2": 827.19,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000008.jpg",
+            "timestamp_frame_index": 8,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6853,
+            "bounding_box": {
+                "x1": 1042.13,
+                "y1": 246.26,
+                "x2": 1466.47,
+                "y2": 828.95
+            }
+        },
+        {
+            "frame": "frame_000008.jpg",
+            "timestamp_frame_index": 8,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5124,
+            "bounding_box": {
+                "x1": 925.06,
+                "y1": 447.0,
+                "x2": 1046.13,
+                "y2": 851.2
+            }
+        },
+        {
+            "frame": "frame_000008.jpg",
+            "timestamp_frame_index": 8,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4612,
+            "bounding_box": {
+                "x1": 1720.68,
+                "y1": 494.13,
+                "x2": 1862.06,
+                "y2": 861.1
+            }
+        },
+        {
+            "frame": "frame_000009.jpg",
+            "timestamp_frame_index": 9,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9297,
+            "bounding_box": {
+                "x1": 1043.28,
+                "y1": 247.36,
+                "x2": 1537.18,
+                "y2": 845.81
+            }
+        },
+        {
+            "frame": "frame_000009.jpg",
+            "timestamp_frame_index": 9,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8389,
+            "bounding_box": {
+                "x1": 1726.14,
+                "y1": 493.75,
+                "x2": 1859.1,
+                "y2": 850.39
+            }
+        },
+        {
+            "frame": "frame_000009.jpg",
+            "timestamp_frame_index": 9,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7767,
+            "bounding_box": {
+                "x1": 1591.36,
+                "y1": 487.63,
+                "x2": 1723.71,
+                "y2": 848.47
+            }
+        },
+        {
+            "frame": "frame_000009.jpg",
+            "timestamp_frame_index": 9,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6574,
+            "bounding_box": {
+                "x1": 1509.48,
+                "y1": 496.83,
+                "x2": 1604.17,
+                "y2": 846.7
+            }
+        },
+        {
+            "frame": "frame_000009.jpg",
+            "timestamp_frame_index": 9,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5431,
+            "bounding_box": {
+                "x1": 926.95,
+                "y1": 454.3,
+                "x2": 1038.44,
+                "y2": 849.86
+            }
+        },
+        {
+            "frame": "frame_000009.jpg",
+            "timestamp_frame_index": 9,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4337,
+            "bounding_box": {
+                "x1": 1058.81,
+                "y1": 489.75,
+                "x2": 1174.4,
+                "y2": 834.19
+            }
+        },
+        {
+            "frame": "frame_000009.jpg",
+            "timestamp_frame_index": 9,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3899,
+            "bounding_box": {
+                "x1": 1130.62,
+                "y1": 548.96,
+                "x2": 1252.81,
+                "y2": 838.03
+            }
+        },
+        {
+            "frame": "frame_000010.jpg",
+            "timestamp_frame_index": 10,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9298,
+            "bounding_box": {
+                "x1": 1043.3,
+                "y1": 247.33,
+                "x2": 1537.18,
+                "y2": 845.79
+            }
+        },
+        {
+            "frame": "frame_000010.jpg",
+            "timestamp_frame_index": 10,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8391,
+            "bounding_box": {
+                "x1": 1726.16,
+                "y1": 493.74,
+                "x2": 1859.1,
+                "y2": 850.36
+            }
+        },
+        {
+            "frame": "frame_000010.jpg",
+            "timestamp_frame_index": 10,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7768,
+            "bounding_box": {
+                "x1": 1591.37,
+                "y1": 487.61,
+                "x2": 1723.7,
+                "y2": 848.5
+            }
+        },
+        {
+            "frame": "frame_000010.jpg",
+            "timestamp_frame_index": 10,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6582,
+            "bounding_box": {
+                "x1": 1509.57,
+                "y1": 496.72,
+                "x2": 1604.16,
+                "y2": 846.67
+            }
+        },
+        {
+            "frame": "frame_000010.jpg",
+            "timestamp_frame_index": 10,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5434,
+            "bounding_box": {
+                "x1": 926.95,
+                "y1": 454.32,
+                "x2": 1038.43,
+                "y2": 849.86
+            }
+        },
+        {
+            "frame": "frame_000010.jpg",
+            "timestamp_frame_index": 10,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4334,
+            "bounding_box": {
+                "x1": 1058.86,
+                "y1": 489.87,
+                "x2": 1174.42,
+                "y2": 834.23
+            }
+        },
+        {
+            "frame": "frame_000010.jpg",
+            "timestamp_frame_index": 10,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3908,
+            "bounding_box": {
+                "x1": 1130.57,
+                "y1": 548.93,
+                "x2": 1252.82,
+                "y2": 838.06
+            }
+        },
+        {
+            "frame": "frame_000011.jpg",
+            "timestamp_frame_index": 11,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.931,
+            "bounding_box": {
+                "x1": 1043.56,
+                "y1": 246.91,
+                "x2": 1537.21,
+                "y2": 845.53
+            }
+        },
+        {
+            "frame": "frame_000011.jpg",
+            "timestamp_frame_index": 11,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8371,
+            "bounding_box": {
+                "x1": 1726.48,
+                "y1": 493.81,
+                "x2": 1858.99,
+                "y2": 850.24
+            }
+        },
+        {
+            "frame": "frame_000011.jpg",
+            "timestamp_frame_index": 11,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7766,
+            "bounding_box": {
+                "x1": 1591.12,
+                "y1": 487.28,
+                "x2": 1723.71,
+                "y2": 848.37
+            }
+        },
+        {
+            "frame": "frame_000011.jpg",
+            "timestamp_frame_index": 11,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6681,
+            "bounding_box": {
+                "x1": 1509.21,
+                "y1": 496.56,
+                "x2": 1603.94,
+                "y2": 846.73
+            }
+        },
+        {
+            "frame": "frame_000011.jpg",
+            "timestamp_frame_index": 11,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5125,
+            "bounding_box": {
+                "x1": 927.19,
+                "y1": 446.13,
+                "x2": 1094.65,
+                "y2": 850.06
+            }
+        },
+        {
+            "frame": "frame_000011.jpg",
+            "timestamp_frame_index": 11,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.427,
+            "bounding_box": {
+                "x1": 1058.78,
+                "y1": 488.88,
+                "x2": 1174.3,
+                "y2": 834.69
+            }
+        },
+        {
+            "frame": "frame_000011.jpg",
+            "timestamp_frame_index": 11,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.385,
+            "bounding_box": {
+                "x1": 1129.83,
+                "y1": 549.2,
+                "x2": 1252.88,
+                "y2": 837.87
+            }
+        },
+        {
+            "frame": "frame_000012.jpg",
+            "timestamp_frame_index": 12,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9311,
+            "bounding_box": {
+                "x1": 1043.55,
+                "y1": 246.91,
+                "x2": 1537.21,
+                "y2": 845.56
+            }
+        },
+        {
+            "frame": "frame_000012.jpg",
+            "timestamp_frame_index": 12,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8372,
+            "bounding_box": {
+                "x1": 1726.48,
+                "y1": 493.81,
+                "x2": 1858.99,
+                "y2": 850.24
+            }
+        },
+        {
+            "frame": "frame_000012.jpg",
+            "timestamp_frame_index": 12,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7767,
+            "bounding_box": {
+                "x1": 1591.13,
+                "y1": 487.27,
+                "x2": 1723.72,
+                "y2": 848.37
+            }
+        },
+        {
+            "frame": "frame_000012.jpg",
+            "timestamp_frame_index": 12,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6684,
+            "bounding_box": {
+                "x1": 1509.16,
+                "y1": 496.54,
+                "x2": 1603.94,
+                "y2": 846.74
+            }
+        },
+        {
+            "frame": "frame_000012.jpg",
+            "timestamp_frame_index": 12,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5128,
+            "bounding_box": {
+                "x1": 927.19,
+                "y1": 446.12,
+                "x2": 1094.65,
+                "y2": 850.06
+            }
+        },
+        {
+            "frame": "frame_000012.jpg",
+            "timestamp_frame_index": 12,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4273,
+            "bounding_box": {
+                "x1": 1058.77,
+                "y1": 488.86,
+                "x2": 1174.31,
+                "y2": 834.69
+            }
+        },
+        {
+            "frame": "frame_000012.jpg",
+            "timestamp_frame_index": 12,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3857,
+            "bounding_box": {
+                "x1": 1129.83,
+                "y1": 549.19,
+                "x2": 1252.88,
+                "y2": 837.88
+            }
+        },
+        {
+            "frame": "frame_000013.jpg",
+            "timestamp_frame_index": 13,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9311,
+            "bounding_box": {
+                "x1": 1043.56,
+                "y1": 246.91,
+                "x2": 1537.21,
+                "y2": 845.55
+            }
+        },
+        {
+            "frame": "frame_000013.jpg",
+            "timestamp_frame_index": 13,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8371,
+            "bounding_box": {
+                "x1": 1726.48,
+                "y1": 493.81,
+                "x2": 1858.99,
+                "y2": 850.27
+            }
+        },
+        {
+            "frame": "frame_000013.jpg",
+            "timestamp_frame_index": 13,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7766,
+            "bounding_box": {
+                "x1": 1591.12,
+                "y1": 487.27,
+                "x2": 1723.71,
+                "y2": 848.37
+            }
+        },
+        {
+            "frame": "frame_000013.jpg",
+            "timestamp_frame_index": 13,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6682,
+            "bounding_box": {
+                "x1": 1509.13,
+                "y1": 496.54,
+                "x2": 1603.94,
+                "y2": 846.74
+            }
+        },
+        {
+            "frame": "frame_000013.jpg",
+            "timestamp_frame_index": 13,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5123,
+            "bounding_box": {
+                "x1": 927.19,
+                "y1": 446.14,
+                "x2": 1094.65,
+                "y2": 850.05
+            }
+        },
+        {
+            "frame": "frame_000013.jpg",
+            "timestamp_frame_index": 13,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4272,
+            "bounding_box": {
+                "x1": 1058.78,
+                "y1": 488.89,
+                "x2": 1174.29,
+                "y2": 834.68
+            }
+        },
+        {
+            "frame": "frame_000013.jpg",
+            "timestamp_frame_index": 13,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3858,
+            "bounding_box": {
+                "x1": 1129.85,
+                "y1": 549.2,
+                "x2": 1252.88,
+                "y2": 837.88
+            }
+        },
+        {
+            "frame": "frame_000014.jpg",
+            "timestamp_frame_index": 14,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.931,
+            "bounding_box": {
+                "x1": 1043.55,
+                "y1": 246.91,
+                "x2": 1537.2,
+                "y2": 845.52
+            }
+        },
+        {
+            "frame": "frame_000014.jpg",
+            "timestamp_frame_index": 14,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.837,
+            "bounding_box": {
+                "x1": 1726.48,
+                "y1": 493.82,
+                "x2": 1859.0,
+                "y2": 850.27
+            }
+        },
+        {
+            "frame": "frame_000014.jpg",
+            "timestamp_frame_index": 14,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7765,
+            "bounding_box": {
+                "x1": 1591.12,
+                "y1": 487.27,
+                "x2": 1723.71,
+                "y2": 848.36
+            }
+        },
+        {
+            "frame": "frame_000014.jpg",
+            "timestamp_frame_index": 14,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.668,
+            "bounding_box": {
+                "x1": 1509.25,
+                "y1": 496.54,
+                "x2": 1603.95,
+                "y2": 846.73
+            }
+        },
+        {
+            "frame": "frame_000014.jpg",
+            "timestamp_frame_index": 14,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5126,
+            "bounding_box": {
+                "x1": 927.19,
+                "y1": 446.12,
+                "x2": 1094.64,
+                "y2": 850.06
+            }
+        },
+        {
+            "frame": "frame_000014.jpg",
+            "timestamp_frame_index": 14,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4272,
+            "bounding_box": {
+                "x1": 1058.75,
+                "y1": 488.85,
+                "x2": 1174.3,
+                "y2": 834.69
+            }
+        },
+        {
+            "frame": "frame_000014.jpg",
+            "timestamp_frame_index": 14,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3857,
+            "bounding_box": {
+                "x1": 1129.83,
+                "y1": 549.17,
+                "x2": 1252.88,
+                "y2": 837.87
+            }
+        },
+        {
+            "frame": "frame_000015.jpg",
+            "timestamp_frame_index": 15,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5141,
+            "bounding_box": {
+                "x1": 1513.83,
+                "y1": 259.78,
+                "x2": 1617.55,
+                "y2": 496.48
+            }
+        },
+        {
+            "frame": "frame_000016.jpg",
+            "timestamp_frame_index": 16,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7406,
+            "bounding_box": {
+                "x1": 1317.5,
+                "y1": 569.9,
+                "x2": 1446.13,
+                "y2": 853.88
+            }
+        },
+        {
+            "frame": "frame_000016.jpg",
+            "timestamp_frame_index": 16,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.627,
+            "bounding_box": {
+                "x1": 1514.22,
+                "y1": 269.15,
+                "x2": 1616.32,
+                "y2": 501.42
+            }
+        },
+        {
+            "frame": "frame_000016.jpg",
+            "timestamp_frame_index": 16,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5825,
+            "bounding_box": {
+                "x1": 1338.96,
+                "y1": 276.77,
+                "x2": 1431.79,
+                "y2": 502.0
+            }
+        },
+        {
+            "frame": "frame_000016.jpg",
+            "timestamp_frame_index": 16,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4922,
+            "bounding_box": {
+                "x1": 1513.09,
+                "y1": 585.14,
+                "x2": 1594.78,
+                "y2": 796.13
+            }
+        },
+        {
+            "frame": "frame_000016.jpg",
+            "timestamp_frame_index": 16,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.447,
+            "bounding_box": {
+                "x1": 1293.73,
+                "y1": 291.4,
+                "x2": 1351.21,
+                "y2": 487.17
+            }
+        },
+        {
+            "frame": "frame_000016.jpg",
+            "timestamp_frame_index": 16,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3988,
+            "bounding_box": {
+                "x1": 1469.3,
+                "y1": 586.23,
+                "x2": 1523.62,
+                "y2": 742.35
+            }
+        },
+        {
+            "frame": "frame_000016.jpg",
+            "timestamp_frame_index": 16,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3859,
+            "bounding_box": {
+                "x1": 1600.27,
+                "y1": 291.55,
+                "x2": 1658.81,
+                "y2": 474.66
+            }
+        },
+        {
+            "frame": "frame_000016.jpg",
+            "timestamp_frame_index": 16,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3765,
+            "bounding_box": {
+                "x1": 1400.69,
+                "y1": 602.03,
+                "x2": 1475.35,
+                "y2": 807.21
+            }
+        },
+        {
+            "frame": "frame_000017.jpg",
+            "timestamp_frame_index": 17,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7404,
+            "bounding_box": {
+                "x1": 1317.5,
+                "y1": 569.88,
+                "x2": 1446.14,
+                "y2": 853.86
+            }
+        },
+        {
+            "frame": "frame_000017.jpg",
+            "timestamp_frame_index": 17,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6273,
+            "bounding_box": {
+                "x1": 1514.14,
+                "y1": 269.09,
+                "x2": 1616.31,
+                "y2": 501.45
+            }
+        },
+        {
+            "frame": "frame_000017.jpg",
+            "timestamp_frame_index": 17,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5827,
+            "bounding_box": {
+                "x1": 1338.96,
+                "y1": 276.76,
+                "x2": 1431.78,
+                "y2": 502.0
+            }
+        },
+        {
+            "frame": "frame_000017.jpg",
+            "timestamp_frame_index": 17,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.493,
+            "bounding_box": {
+                "x1": 1513.05,
+                "y1": 585.13,
+                "x2": 1594.75,
+                "y2": 796.13
+            }
+        },
+        {
+            "frame": "frame_000017.jpg",
+            "timestamp_frame_index": 17,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4476,
+            "bounding_box": {
+                "x1": 1293.72,
+                "y1": 291.39,
+                "x2": 1351.22,
+                "y2": 487.16
+            }
+        },
+        {
+            "frame": "frame_000017.jpg",
+            "timestamp_frame_index": 17,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3981,
+            "bounding_box": {
+                "x1": 1469.28,
+                "y1": 586.21,
+                "x2": 1523.62,
+                "y2": 742.36
+            }
+        },
+        {
+            "frame": "frame_000017.jpg",
+            "timestamp_frame_index": 17,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3858,
+            "bounding_box": {
+                "x1": 1600.29,
+                "y1": 291.54,
+                "x2": 1658.83,
+                "y2": 474.68
+            }
+        },
+        {
+            "frame": "frame_000017.jpg",
+            "timestamp_frame_index": 17,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.375,
+            "bounding_box": {
+                "x1": 1400.69,
+                "y1": 602.02,
+                "x2": 1475.37,
+                "y2": 807.21
+            }
+        },
+        {
+            "frame": "frame_000018.jpg",
+            "timestamp_frame_index": 18,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7399,
+            "bounding_box": {
+                "x1": 1317.5,
+                "y1": 569.9,
+                "x2": 1446.14,
+                "y2": 853.89
+            }
+        },
+        {
+            "frame": "frame_000018.jpg",
+            "timestamp_frame_index": 18,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6254,
+            "bounding_box": {
+                "x1": 1514.15,
+                "y1": 269.12,
+                "x2": 1616.32,
+                "y2": 501.44
+            }
+        },
+        {
+            "frame": "frame_000018.jpg",
+            "timestamp_frame_index": 18,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5816,
+            "bounding_box": {
+                "x1": 1338.96,
+                "y1": 276.76,
+                "x2": 1431.79,
+                "y2": 502.0
+            }
+        },
+        {
+            "frame": "frame_000018.jpg",
+            "timestamp_frame_index": 18,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4914,
+            "bounding_box": {
+                "x1": 1513.08,
+                "y1": 585.14,
+                "x2": 1594.78,
+                "y2": 796.13
+            }
+        },
+        {
+            "frame": "frame_000018.jpg",
+            "timestamp_frame_index": 18,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4466,
+            "bounding_box": {
+                "x1": 1293.72,
+                "y1": 291.41,
+                "x2": 1351.22,
+                "y2": 487.17
+            }
+        },
+        {
+            "frame": "frame_000018.jpg",
+            "timestamp_frame_index": 18,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3976,
+            "bounding_box": {
+                "x1": 1469.28,
+                "y1": 586.22,
+                "x2": 1523.63,
+                "y2": 742.35
+            }
+        },
+        {
+            "frame": "frame_000018.jpg",
+            "timestamp_frame_index": 18,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3851,
+            "bounding_box": {
+                "x1": 1600.28,
+                "y1": 291.56,
+                "x2": 1658.81,
+                "y2": 474.66
+            }
+        },
+        {
+            "frame": "frame_000018.jpg",
+            "timestamp_frame_index": 18,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3748,
+            "bounding_box": {
+                "x1": 1400.69,
+                "y1": 602.04,
+                "x2": 1475.34,
+                "y2": 807.16
+            }
+        },
+        {
+            "frame": "frame_000019.jpg",
+            "timestamp_frame_index": 19,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7389,
+            "bounding_box": {
+                "x1": 1317.5,
+                "y1": 569.89,
+                "x2": 1446.13,
+                "y2": 853.9
+            }
+        },
+        {
+            "frame": "frame_000019.jpg",
+            "timestamp_frame_index": 19,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6257,
+            "bounding_box": {
+                "x1": 1514.14,
+                "y1": 269.06,
+                "x2": 1616.31,
+                "y2": 501.44
+            }
+        },
+        {
+            "frame": "frame_000019.jpg",
+            "timestamp_frame_index": 19,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5817,
+            "bounding_box": {
+                "x1": 1338.96,
+                "y1": 276.72,
+                "x2": 1431.82,
+                "y2": 501.99
+            }
+        },
+        {
+            "frame": "frame_000019.jpg",
+            "timestamp_frame_index": 19,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4919,
+            "bounding_box": {
+                "x1": 1513.06,
+                "y1": 585.13,
+                "x2": 1594.88,
+                "y2": 796.13
+            }
+        },
+        {
+            "frame": "frame_000019.jpg",
+            "timestamp_frame_index": 19,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.446,
+            "bounding_box": {
+                "x1": 1293.72,
+                "y1": 291.41,
+                "x2": 1351.21,
+                "y2": 487.17
+            }
+        },
+        {
+            "frame": "frame_000019.jpg",
+            "timestamp_frame_index": 19,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3961,
+            "bounding_box": {
+                "x1": 1469.27,
+                "y1": 586.22,
+                "x2": 1523.63,
+                "y2": 742.37
+            }
+        },
+        {
+            "frame": "frame_000019.jpg",
+            "timestamp_frame_index": 19,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3859,
+            "bounding_box": {
+                "x1": 1600.18,
+                "y1": 291.64,
+                "x2": 1658.84,
+                "y2": 474.7
+            }
+        },
+        {
+            "frame": "frame_000019.jpg",
+            "timestamp_frame_index": 19,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3742,
+            "bounding_box": {
+                "x1": 1400.68,
+                "y1": 602.04,
+                "x2": 1475.35,
+                "y2": 807.23
+            }
+        },
+        {
+            "frame": "frame_000020.jpg",
+            "timestamp_frame_index": 20,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7445,
+            "bounding_box": {
+                "x1": 1317.58,
+                "y1": 570.46,
+                "x2": 1446.61,
+                "y2": 854.05
+            }
+        },
+        {
+            "frame": "frame_000020.jpg",
+            "timestamp_frame_index": 20,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6227,
+            "bounding_box": {
+                "x1": 1514.06,
+                "y1": 269.55,
+                "x2": 1616.39,
+                "y2": 501.48
+            }
+        },
+        {
+            "frame": "frame_000020.jpg",
+            "timestamp_frame_index": 20,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5848,
+            "bounding_box": {
+                "x1": 1339.21,
+                "y1": 276.35,
+                "x2": 1431.24,
+                "y2": 501.97
+            }
+        },
+        {
+            "frame": "frame_000020.jpg",
+            "timestamp_frame_index": 20,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.51,
+            "bounding_box": {
+                "x1": 1513.46,
+                "y1": 585.89,
+                "x2": 1596.75,
+                "y2": 796.3
+            }
+        },
+        {
+            "frame": "frame_000020.jpg",
+            "timestamp_frame_index": 20,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4583,
+            "bounding_box": {
+                "x1": 1293.52,
+                "y1": 292.25,
+                "x2": 1351.33,
+                "y2": 487.31
+            }
+        },
+        {
+            "frame": "frame_000020.jpg",
+            "timestamp_frame_index": 20,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4191,
+            "bounding_box": {
+                "x1": 1470.09,
+                "y1": 585.9,
+                "x2": 1524.21,
+                "y2": 742.2
+            }
+        },
+        {
+            "frame": "frame_000020.jpg",
+            "timestamp_frame_index": 20,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4113,
+            "bounding_box": {
+                "x1": 1600.65,
+                "y1": 291.2,
+                "x2": 1659.52,
+                "y2": 475.07
+            }
+        },
+        {
+            "frame": "frame_000020.jpg",
+            "timestamp_frame_index": 20,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3531,
+            "bounding_box": {
+                "x1": 1181.08,
+                "y1": 370.58,
+                "x2": 1228.53,
+                "y2": 483.25
+            }
+        },
+        {
+            "frame": "frame_000021.jpg",
+            "timestamp_frame_index": 21,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7428,
+            "bounding_box": {
+                "x1": 1317.58,
+                "y1": 570.46,
+                "x2": 1446.6,
+                "y2": 854.05
+            }
+        },
+        {
+            "frame": "frame_000021.jpg",
+            "timestamp_frame_index": 21,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6224,
+            "bounding_box": {
+                "x1": 1514.05,
+                "y1": 269.56,
+                "x2": 1616.43,
+                "y2": 501.48
+            }
+        },
+        {
+            "frame": "frame_000021.jpg",
+            "timestamp_frame_index": 21,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5853,
+            "bounding_box": {
+                "x1": 1339.21,
+                "y1": 276.32,
+                "x2": 1431.2,
+                "y2": 501.95
+            }
+        },
+        {
+            "frame": "frame_000021.jpg",
+            "timestamp_frame_index": 21,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5072,
+            "bounding_box": {
+                "x1": 1513.43,
+                "y1": 585.92,
+                "x2": 1596.42,
+                "y2": 796.3
+            }
+        },
+        {
+            "frame": "frame_000021.jpg",
+            "timestamp_frame_index": 21,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4596,
+            "bounding_box": {
+                "x1": 1293.48,
+                "y1": 292.29,
+                "x2": 1351.4,
+                "y2": 487.35
+            }
+        },
+        {
+            "frame": "frame_000021.jpg",
+            "timestamp_frame_index": 21,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4182,
+            "bounding_box": {
+                "x1": 1470.1,
+                "y1": 585.92,
+                "x2": 1524.19,
+                "y2": 742.21
+            }
+        },
+        {
+            "frame": "frame_000021.jpg",
+            "timestamp_frame_index": 21,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4097,
+            "bounding_box": {
+                "x1": 1600.67,
+                "y1": 291.21,
+                "x2": 1659.56,
+                "y2": 475.11
+            }
+        },
+        {
+            "frame": "frame_000022.jpg",
+            "timestamp_frame_index": 22,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7384,
+            "bounding_box": {
+                "x1": 1187.61,
+                "y1": 393.55,
+                "x2": 1506.61,
+                "y2": 771.73
+            }
+        },
+        {
+            "frame": "frame_000023.jpg",
+            "timestamp_frame_index": 23,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7642,
+            "bounding_box": {
+                "x1": 975.88,
+                "y1": 577.07,
+                "x2": 1154.72,
+                "y2": 816.94
+            }
+        },
+        {
+            "frame": "frame_000023.jpg",
+            "timestamp_frame_index": 23,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6084,
+            "bounding_box": {
+                "x1": 1225.14,
+                "y1": 394.04,
+                "x2": 1596.2,
+                "y2": 762.24
+            }
+        },
+        {
+            "frame": "frame_000023.jpg",
+            "timestamp_frame_index": 23,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3505,
+            "bounding_box": {
+                "x1": 1187.34,
+                "y1": 551.75,
+                "x2": 1266.53,
+                "y2": 768.03
+            }
+        },
+        {
+            "frame": "frame_000024.jpg",
+            "timestamp_frame_index": 24,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7473,
+            "bounding_box": {
+                "x1": 976.57,
+                "y1": 576.57,
+                "x2": 1158.02,
+                "y2": 816.75
+            }
+        },
+        {
+            "frame": "frame_000024.jpg",
+            "timestamp_frame_index": 24,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6146,
+            "bounding_box": {
+                "x1": 1226.81,
+                "y1": 394.23,
+                "x2": 1599.39,
+                "y2": 761.5
+            }
+        },
+        {
+            "frame": "frame_000025.jpg",
+            "timestamp_frame_index": 25,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7451,
+            "bounding_box": {
+                "x1": 976.59,
+                "y1": 576.61,
+                "x2": 1157.86,
+                "y2": 816.71
+            }
+        },
+        {
+            "frame": "frame_000025.jpg",
+            "timestamp_frame_index": 25,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6128,
+            "bounding_box": {
+                "x1": 1226.24,
+                "y1": 395.21,
+                "x2": 1598.98,
+                "y2": 761.13
+            }
+        },
+        {
+            "frame": "frame_000026.jpg",
+            "timestamp_frame_index": 26,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7451,
+            "bounding_box": {
+                "x1": 976.59,
+                "y1": 576.61,
+                "x2": 1157.86,
+                "y2": 816.71
+            }
+        },
+        {
+            "frame": "frame_000026.jpg",
+            "timestamp_frame_index": 26,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6127,
+            "bounding_box": {
+                "x1": 1226.26,
+                "y1": 395.21,
+                "x2": 1598.97,
+                "y2": 761.12
+            }
+        },
+        {
+            "frame": "frame_000027.jpg",
+            "timestamp_frame_index": 27,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7451,
+            "bounding_box": {
+                "x1": 976.59,
+                "y1": 576.61,
+                "x2": 1157.86,
+                "y2": 816.71
+            }
+        },
+        {
+            "frame": "frame_000027.jpg",
+            "timestamp_frame_index": 27,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6128,
+            "bounding_box": {
+                "x1": 1226.24,
+                "y1": 395.21,
+                "x2": 1598.98,
+                "y2": 761.13
+            }
+        },
+        {
+            "frame": "frame_000028.jpg",
+            "timestamp_frame_index": 28,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7464,
+            "bounding_box": {
+                "x1": 976.57,
+                "y1": 576.6,
+                "x2": 1157.78,
+                "y2": 816.72
+            }
+        },
+        {
+            "frame": "frame_000028.jpg",
+            "timestamp_frame_index": 28,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6119,
+            "bounding_box": {
+                "x1": 1228.27,
+                "y1": 394.24,
+                "x2": 1598.8,
+                "y2": 761.31
+            }
+        },
+        {
+            "frame": "frame_000029.jpg",
+            "timestamp_frame_index": 29,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5395,
+            "bounding_box": {
+                "x1": 1246.85,
+                "y1": 394.86,
+                "x2": 1511.51,
+                "y2": 624.86
+            }
+        },
+        {
+            "frame": "frame_000037.jpg",
+            "timestamp_frame_index": 37,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4452,
+            "bounding_box": {
+                "x1": 1261.77,
+                "y1": 594.1,
+                "x2": 1403.32,
+                "y2": 700.26
+            }
+        },
+        {
+            "frame": "frame_000038.jpg",
+            "timestamp_frame_index": 38,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4794,
+            "bounding_box": {
+                "x1": 1261.23,
+                "y1": 594.22,
+                "x2": 1403.53,
+                "y2": 700.08
+            }
+        },
+        {
+            "frame": "frame_000039.jpg",
+            "timestamp_frame_index": 39,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4795,
+            "bounding_box": {
+                "x1": 1261.23,
+                "y1": 594.22,
+                "x2": 1403.53,
+                "y2": 700.08
+            }
+        },
+        {
+            "frame": "frame_000040.jpg",
+            "timestamp_frame_index": 40,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4795,
+            "bounding_box": {
+                "x1": 1261.23,
+                "y1": 594.22,
+                "x2": 1403.53,
+                "y2": 700.08
+            }
+        },
+        {
+            "frame": "frame_000041.jpg",
+            "timestamp_frame_index": 41,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4795,
+            "bounding_box": {
+                "x1": 1261.23,
+                "y1": 594.22,
+                "x2": 1403.53,
+                "y2": 700.08
+            }
+        },
+        {
+            "frame": "frame_000042.jpg",
+            "timestamp_frame_index": 42,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4776,
+            "bounding_box": {
+                "x1": 1261.39,
+                "y1": 594.22,
+                "x2": 1403.54,
+                "y2": 700.08
+            }
+        },
+        {
+            "frame": "frame_000057.jpg",
+            "timestamp_frame_index": 57,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9252,
+            "bounding_box": {
+                "x1": 1258.29,
+                "y1": 387.56,
+                "x2": 1781.47,
+                "y2": 818.51
+            }
+        },
+        {
+            "frame": "frame_000058.jpg",
+            "timestamp_frame_index": 58,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9259,
+            "bounding_box": {
+                "x1": 1258.46,
+                "y1": 388.05,
+                "x2": 1781.93,
+                "y2": 817.55
+            }
+        },
+        {
+            "frame": "frame_000059.jpg",
+            "timestamp_frame_index": 59,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9259,
+            "bounding_box": {
+                "x1": 1258.45,
+                "y1": 388.04,
+                "x2": 1781.92,
+                "y2": 817.55
+            }
+        },
+        {
+            "frame": "frame_000060.jpg",
+            "timestamp_frame_index": 60,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9256,
+            "bounding_box": {
+                "x1": 1258.51,
+                "y1": 388.02,
+                "x2": 1781.93,
+                "y2": 817.53
+            }
+        },
+        {
+            "frame": "frame_000061.jpg",
+            "timestamp_frame_index": 61,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.925,
+            "bounding_box": {
+                "x1": 1258.6,
+                "y1": 388.14,
+                "x2": 1782.06,
+                "y2": 817.61
+            }
+        },
+        {
+            "frame": "frame_000062.jpg",
+            "timestamp_frame_index": 62,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.925,
+            "bounding_box": {
+                "x1": 1258.61,
+                "y1": 388.13,
+                "x2": 1782.06,
+                "y2": 817.63
+            }
+        },
+        {
+            "frame": "frame_000063.jpg",
+            "timestamp_frame_index": 63,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9248,
+            "bounding_box": {
+                "x1": 1258.6,
+                "y1": 388.13,
+                "x2": 1782.08,
+                "y2": 817.59
+            }
+        },
+        {
+            "frame": "frame_000064.jpg",
+            "timestamp_frame_index": 64,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9249,
+            "bounding_box": {
+                "x1": 1258.6,
+                "y1": 388.13,
+                "x2": 1782.11,
+                "y2": 817.61
+            }
+        },
+        {
+            "frame": "frame_000065.jpg",
+            "timestamp_frame_index": 65,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3854,
+            "bounding_box": {
+                "x1": 687.28,
+                "y1": 437.18,
+                "x2": 826.69,
+                "y2": 694.05
+            }
+        },
+        {
+            "frame": "frame_000066.jpg",
+            "timestamp_frame_index": 66,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3935,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.67,
+                "x2": 827.17,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000067.jpg",
+            "timestamp_frame_index": 67,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3933,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.69,
+                "x2": 827.3,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000068.jpg",
+            "timestamp_frame_index": 68,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3933,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.69,
+                "x2": 827.3,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000069.jpg",
+            "timestamp_frame_index": 69,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3933,
+            "bounding_box": {
+                "x1": 686.85,
+                "y1": 436.69,
+                "x2": 827.3,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000070.jpg",
+            "timestamp_frame_index": 70,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3934,
+            "bounding_box": {
+                "x1": 686.86,
+                "y1": 436.69,
+                "x2": 827.32,
+                "y2": 694.18
+            }
+        },
+        {
+            "frame": "frame_000071.jpg",
+            "timestamp_frame_index": 71,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6907,
+            "bounding_box": {
+                "x1": 1041.98,
+                "y1": 246.24,
+                "x2": 1469.09,
+                "y2": 828.65
+            }
+        },
+        {
+            "frame": "frame_000071.jpg",
+            "timestamp_frame_index": 71,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5394,
+            "bounding_box": {
+                "x1": 925.17,
+                "y1": 446.83,
+                "x2": 1046.85,
+                "y2": 851.59
+            }
+        },
+        {
+            "frame": "frame_000071.jpg",
+            "timestamp_frame_index": 71,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4913,
+            "bounding_box": {
+                "x1": 1721.06,
+                "y1": 494.36,
+                "x2": 1862.19,
+                "y2": 856.16
+            }
+        },
+        {
+            "frame": "frame_000071.jpg",
+            "timestamp_frame_index": 71,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3896,
+            "bounding_box": {
+                "x1": 1591.78,
+                "y1": 484.93,
+                "x2": 1724.44,
+                "y2": 805.41
+            }
+        },
+        {
+            "frame": "frame_000072.jpg",
+            "timestamp_frame_index": 72,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9304,
+            "bounding_box": {
+                "x1": 1043.52,
+                "y1": 247.14,
+                "x2": 1537.7,
+                "y2": 845.89
+            }
+        },
+        {
+            "frame": "frame_000072.jpg",
+            "timestamp_frame_index": 72,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.836,
+            "bounding_box": {
+                "x1": 1726.13,
+                "y1": 493.95,
+                "x2": 1859.18,
+                "y2": 850.23
+            }
+        },
+        {
+            "frame": "frame_000072.jpg",
+            "timestamp_frame_index": 72,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7751,
+            "bounding_box": {
+                "x1": 1591.19,
+                "y1": 487.74,
+                "x2": 1723.78,
+                "y2": 848.49
+            }
+        },
+        {
+            "frame": "frame_000072.jpg",
+            "timestamp_frame_index": 72,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6459,
+            "bounding_box": {
+                "x1": 1510.36,
+                "y1": 496.66,
+                "x2": 1604.35,
+                "y2": 846.42
+            }
+        },
+        {
+            "frame": "frame_000072.jpg",
+            "timestamp_frame_index": 72,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5538,
+            "bounding_box": {
+                "x1": 926.89,
+                "y1": 453.89,
+                "x2": 1038.39,
+                "y2": 849.96
+            }
+        },
+        {
+            "frame": "frame_000072.jpg",
+            "timestamp_frame_index": 72,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4407,
+            "bounding_box": {
+                "x1": 1058.55,
+                "y1": 490.41,
+                "x2": 1174.2,
+                "y2": 834.92
+            }
+        },
+        {
+            "frame": "frame_000072.jpg",
+            "timestamp_frame_index": 72,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4072,
+            "bounding_box": {
+                "x1": 1131.25,
+                "y1": 549.34,
+                "x2": 1253.1,
+                "y2": 838.21
+            }
+        },
+        {
+            "frame": "frame_000073.jpg",
+            "timestamp_frame_index": 73,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9304,
+            "bounding_box": {
+                "x1": 1043.55,
+                "y1": 247.16,
+                "x2": 1537.69,
+                "y2": 845.85
+            }
+        },
+        {
+            "frame": "frame_000073.jpg",
+            "timestamp_frame_index": 73,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8361,
+            "bounding_box": {
+                "x1": 1726.13,
+                "y1": 493.98,
+                "x2": 1859.18,
+                "y2": 850.23
+            }
+        },
+        {
+            "frame": "frame_000073.jpg",
+            "timestamp_frame_index": 73,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7749,
+            "bounding_box": {
+                "x1": 1591.2,
+                "y1": 487.74,
+                "x2": 1723.77,
+                "y2": 848.48
+            }
+        },
+        {
+            "frame": "frame_000073.jpg",
+            "timestamp_frame_index": 73,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6464,
+            "bounding_box": {
+                "x1": 1510.26,
+                "y1": 496.61,
+                "x2": 1604.35,
+                "y2": 846.43
+            }
+        },
+        {
+            "frame": "frame_000073.jpg",
+            "timestamp_frame_index": 73,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5528,
+            "bounding_box": {
+                "x1": 926.9,
+                "y1": 453.83,
+                "x2": 1038.4,
+                "y2": 849.95
+            }
+        },
+        {
+            "frame": "frame_000073.jpg",
+            "timestamp_frame_index": 73,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4409,
+            "bounding_box": {
+                "x1": 1058.57,
+                "y1": 490.36,
+                "x2": 1174.22,
+                "y2": 834.94
+            }
+        },
+        {
+            "frame": "frame_000073.jpg",
+            "timestamp_frame_index": 73,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4073,
+            "bounding_box": {
+                "x1": 1131.22,
+                "y1": 549.32,
+                "x2": 1253.1,
+                "y2": 838.21
+            }
+        },
+        {
+            "frame": "frame_000074.jpg",
+            "timestamp_frame_index": 74,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9303,
+            "bounding_box": {
+                "x1": 1043.51,
+                "y1": 247.16,
+                "x2": 1537.66,
+                "y2": 845.9
+            }
+        },
+        {
+            "frame": "frame_000074.jpg",
+            "timestamp_frame_index": 74,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8358,
+            "bounding_box": {
+                "x1": 1726.13,
+                "y1": 493.99,
+                "x2": 1859.18,
+                "y2": 850.23
+            }
+        },
+        {
+            "frame": "frame_000074.jpg",
+            "timestamp_frame_index": 74,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.775,
+            "bounding_box": {
+                "x1": 1591.2,
+                "y1": 487.77,
+                "x2": 1723.78,
+                "y2": 848.45
+            }
+        },
+        {
+            "frame": "frame_000074.jpg",
+            "timestamp_frame_index": 74,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6483,
+            "bounding_box": {
+                "x1": 1509.52,
+                "y1": 496.69,
+                "x2": 1604.34,
+                "y2": 846.48
+            }
+        },
+        {
+            "frame": "frame_000074.jpg",
+            "timestamp_frame_index": 74,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5534,
+            "bounding_box": {
+                "x1": 926.89,
+                "y1": 453.85,
+                "x2": 1038.52,
+                "y2": 849.96
+            }
+        },
+        {
+            "frame": "frame_000074.jpg",
+            "timestamp_frame_index": 74,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4418,
+            "bounding_box": {
+                "x1": 1058.53,
+                "y1": 490.4,
+                "x2": 1174.18,
+                "y2": 834.94
+            }
+        },
+        {
+            "frame": "frame_000074.jpg",
+            "timestamp_frame_index": 74,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.409,
+            "bounding_box": {
+                "x1": 1131.16,
+                "y1": 549.29,
+                "x2": 1253.11,
+                "y2": 838.2
+            }
+        },
+        {
+            "frame": "frame_000075.jpg",
+            "timestamp_frame_index": 75,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9309,
+            "bounding_box": {
+                "x1": 1043.53,
+                "y1": 246.91,
+                "x2": 1537.27,
+                "y2": 845.67
+            }
+        },
+        {
+            "frame": "frame_000075.jpg",
+            "timestamp_frame_index": 75,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8368,
+            "bounding_box": {
+                "x1": 1726.48,
+                "y1": 493.79,
+                "x2": 1858.99,
+                "y2": 850.24
+            }
+        },
+        {
+            "frame": "frame_000075.jpg",
+            "timestamp_frame_index": 75,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7764,
+            "bounding_box": {
+                "x1": 1591.1,
+                "y1": 487.27,
+                "x2": 1723.71,
+                "y2": 848.36
+            }
+        },
+        {
+            "frame": "frame_000075.jpg",
+            "timestamp_frame_index": 75,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6668,
+            "bounding_box": {
+                "x1": 1509.7,
+                "y1": 496.54,
+                "x2": 1603.99,
+                "y2": 846.73
+            }
+        },
+        {
+            "frame": "frame_000075.jpg",
+            "timestamp_frame_index": 75,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5125,
+            "bounding_box": {
+                "x1": 927.19,
+                "y1": 446.05,
+                "x2": 1094.6,
+                "y2": 850.2
+            }
+        },
+        {
+            "frame": "frame_000075.jpg",
+            "timestamp_frame_index": 75,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4275,
+            "bounding_box": {
+                "x1": 1058.74,
+                "y1": 489.07,
+                "x2": 1174.3,
+                "y2": 834.64
+            }
+        },
+        {
+            "frame": "frame_000075.jpg",
+            "timestamp_frame_index": 75,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.382,
+            "bounding_box": {
+                "x1": 1129.79,
+                "y1": 549.22,
+                "x2": 1252.88,
+                "y2": 837.87
+            }
+        },
+        {
+            "frame": "frame_000076.jpg",
+            "timestamp_frame_index": 76,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9311,
+            "bounding_box": {
+                "x1": 1043.55,
+                "y1": 246.91,
+                "x2": 1537.21,
+                "y2": 845.56
+            }
+        },
+        {
+            "frame": "frame_000076.jpg",
+            "timestamp_frame_index": 76,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.8372,
+            "bounding_box": {
+                "x1": 1726.48,
+                "y1": 493.81,
+                "x2": 1858.99,
+                "y2": 850.24
+            }
+        },
+        {
+            "frame": "frame_000076.jpg",
+            "timestamp_frame_index": 76,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7767,
+            "bounding_box": {
+                "x1": 1591.13,
+                "y1": 487.27,
+                "x2": 1723.72,
+                "y2": 848.37
+            }
+        },
+        {
+            "frame": "frame_000076.jpg",
+            "timestamp_frame_index": 76,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6684,
+            "bounding_box": {
+                "x1": 1509.16,
+                "y1": 496.54,
+                "x2": 1603.94,
+                "y2": 846.74
+            }
+        },
+        {
+            "frame": "frame_000076.jpg",
+            "timestamp_frame_index": 76,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5128,
+            "bounding_box": {
+                "x1": 927.19,
+                "y1": 446.12,
+                "x2": 1094.65,
+                "y2": 850.06
+            }
+        },
+        {
+            "frame": "frame_000076.jpg",
+            "timestamp_frame_index": 76,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4273,
+            "bounding_box": {
+                "x1": 1058.77,
+                "y1": 488.86,
+                "x2": 1174.31,
+                "y2": 834.69
+            }
+        },
+        {
+            "frame": "frame_000076.jpg",
+            "timestamp_frame_index": 76,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3857,
+            "bounding_box": {
+                "x1": 1129.83,
+                "y1": 549.19,
+                "x2": 1252.88,
+                "y2": 837.88
+            }
+        },
+        {
+            "frame": "frame_000077.jpg",
+            "timestamp_frame_index": 77,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9311,
+            "bounding_box": {
+                "x1": 1043.56,
+                "y1": 246.91,
+                "x2": 1537.2,
+                "y2": 845.51
+            }
+        },
+        {
+            "frame": "frame_000077.jpg",
+            "timestamp_frame_index": 77,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.837,
+            "bounding_box": {
+                "x1": 1726.48,
+                "y1": 493.82,
+                "x2": 1859.0,
+                "y2": 850.27
+            }
+        },
+        {
+            "frame": "frame_000077.jpg",
+            "timestamp_frame_index": 77,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7765,
+            "bounding_box": {
+                "x1": 1591.12,
+                "y1": 487.27,
+                "x2": 1723.72,
+                "y2": 848.36
+            }
+        },
+        {
+            "frame": "frame_000077.jpg",
+            "timestamp_frame_index": 77,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6681,
+            "bounding_box": {
+                "x1": 1509.23,
+                "y1": 496.52,
+                "x2": 1603.94,
+                "y2": 846.73
+            }
+        },
+        {
+            "frame": "frame_000077.jpg",
+            "timestamp_frame_index": 77,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5125,
+            "bounding_box": {
+                "x1": 927.19,
+                "y1": 446.12,
+                "x2": 1094.65,
+                "y2": 850.03
+            }
+        },
+        {
+            "frame": "frame_000077.jpg",
+            "timestamp_frame_index": 77,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4273,
+            "bounding_box": {
+                "x1": 1058.75,
+                "y1": 488.83,
+                "x2": 1174.3,
+                "y2": 834.67
+            }
+        },
+        {
+            "frame": "frame_000077.jpg",
+            "timestamp_frame_index": 77,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3866,
+            "bounding_box": {
+                "x1": 1129.83,
+                "y1": 549.18,
+                "x2": 1252.89,
+                "y2": 837.86
+            }
+        },
+        {
+            "frame": "frame_000078.jpg",
+            "timestamp_frame_index": 78,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5322,
+            "bounding_box": {
+                "x1": 1513.33,
+                "y1": 259.38,
+                "x2": 1617.94,
+                "y2": 497.84
+            }
+        },
+        {
+            "frame": "frame_000079.jpg",
+            "timestamp_frame_index": 79,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7438,
+            "bounding_box": {
+                "x1": 1317.59,
+                "y1": 570.54,
+                "x2": 1446.21,
+                "y2": 853.87
+            }
+        },
+        {
+            "frame": "frame_000079.jpg",
+            "timestamp_frame_index": 79,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6294,
+            "bounding_box": {
+                "x1": 1514.05,
+                "y1": 268.86,
+                "x2": 1616.68,
+                "y2": 501.21
+            }
+        },
+        {
+            "frame": "frame_000079.jpg",
+            "timestamp_frame_index": 79,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5955,
+            "bounding_box": {
+                "x1": 1338.75,
+                "y1": 276.16,
+                "x2": 1431.68,
+                "y2": 502.19
+            }
+        },
+        {
+            "frame": "frame_000079.jpg",
+            "timestamp_frame_index": 79,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4894,
+            "bounding_box": {
+                "x1": 1512.93,
+                "y1": 585.3,
+                "x2": 1594.41,
+                "y2": 796.32
+            }
+        },
+        {
+            "frame": "frame_000079.jpg",
+            "timestamp_frame_index": 79,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4402,
+            "bounding_box": {
+                "x1": 1293.92,
+                "y1": 291.2,
+                "x2": 1351.31,
+                "y2": 487.54
+            }
+        },
+        {
+            "frame": "frame_000079.jpg",
+            "timestamp_frame_index": 79,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4053,
+            "bounding_box": {
+                "x1": 1468.46,
+                "y1": 585.97,
+                "x2": 1523.37,
+                "y2": 741.86
+            }
+        },
+        {
+            "frame": "frame_000079.jpg",
+            "timestamp_frame_index": 79,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3663,
+            "bounding_box": {
+                "x1": 1600.44,
+                "y1": 291.3,
+                "x2": 1659.26,
+                "y2": 475.29
+            }
+        },
+        {
+            "frame": "frame_000079.jpg",
+            "timestamp_frame_index": 79,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3651,
+            "bounding_box": {
+                "x1": 1400.51,
+                "y1": 601.89,
+                "x2": 1475.36,
+                "y2": 807.54
+            }
+        },
+        {
+            "frame": "frame_000080.jpg",
+            "timestamp_frame_index": 80,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7431,
+            "bounding_box": {
+                "x1": 1317.58,
+                "y1": 570.46,
+                "x2": 1446.6,
+                "y2": 854.05
+            }
+        },
+        {
+            "frame": "frame_000080.jpg",
+            "timestamp_frame_index": 80,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6214,
+            "bounding_box": {
+                "x1": 1514.13,
+                "y1": 269.65,
+                "x2": 1616.4,
+                "y2": 501.47
+            }
+        },
+        {
+            "frame": "frame_000080.jpg",
+            "timestamp_frame_index": 80,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5832,
+            "bounding_box": {
+                "x1": 1339.22,
+                "y1": 276.35,
+                "x2": 1431.23,
+                "y2": 501.96
+            }
+        },
+        {
+            "frame": "frame_000080.jpg",
+            "timestamp_frame_index": 80,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5095,
+            "bounding_box": {
+                "x1": 1513.46,
+                "y1": 585.89,
+                "x2": 1596.74,
+                "y2": 796.3
+            }
+        },
+        {
+            "frame": "frame_000080.jpg",
+            "timestamp_frame_index": 80,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4593,
+            "bounding_box": {
+                "x1": 1293.5,
+                "y1": 292.33,
+                "x2": 1351.34,
+                "y2": 487.32
+            }
+        },
+        {
+            "frame": "frame_000080.jpg",
+            "timestamp_frame_index": 80,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4184,
+            "bounding_box": {
+                "x1": 1470.09,
+                "y1": 585.9,
+                "x2": 1524.21,
+                "y2": 742.21
+            }
+        },
+        {
+            "frame": "frame_000080.jpg",
+            "timestamp_frame_index": 80,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4112,
+            "bounding_box": {
+                "x1": 1600.68,
+                "y1": 291.18,
+                "x2": 1659.52,
+                "y2": 475.08
+            }
+        },
+        {
+            "frame": "frame_000080.jpg",
+            "timestamp_frame_index": 80,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3536,
+            "bounding_box": {
+                "x1": 1181.08,
+                "y1": 370.58,
+                "x2": 1228.53,
+                "y2": 483.24
+            }
+        },
+        {
+            "frame": "frame_000081.jpg",
+            "timestamp_frame_index": 81,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7429,
+            "bounding_box": {
+                "x1": 1317.58,
+                "y1": 570.47,
+                "x2": 1446.6,
+                "y2": 854.05
+            }
+        },
+        {
+            "frame": "frame_000081.jpg",
+            "timestamp_frame_index": 81,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6227,
+            "bounding_box": {
+                "x1": 1514.11,
+                "y1": 269.64,
+                "x2": 1616.42,
+                "y2": 501.48
+            }
+        },
+        {
+            "frame": "frame_000081.jpg",
+            "timestamp_frame_index": 81,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5831,
+            "bounding_box": {
+                "x1": 1339.23,
+                "y1": 276.33,
+                "x2": 1431.24,
+                "y2": 501.96
+            }
+        },
+        {
+            "frame": "frame_000081.jpg",
+            "timestamp_frame_index": 81,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5103,
+            "bounding_box": {
+                "x1": 1513.47,
+                "y1": 585.88,
+                "x2": 1596.81,
+                "y2": 796.3
+            }
+        },
+        {
+            "frame": "frame_000081.jpg",
+            "timestamp_frame_index": 81,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4589,
+            "bounding_box": {
+                "x1": 1293.48,
+                "y1": 292.31,
+                "x2": 1351.33,
+                "y2": 487.33
+            }
+        },
+        {
+            "frame": "frame_000081.jpg",
+            "timestamp_frame_index": 81,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.415,
+            "bounding_box": {
+                "x1": 1470.08,
+                "y1": 585.9,
+                "x2": 1524.2,
+                "y2": 742.22
+            }
+        },
+        {
+            "frame": "frame_000081.jpg",
+            "timestamp_frame_index": 81,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4095,
+            "bounding_box": {
+                "x1": 1600.69,
+                "y1": 291.24,
+                "x2": 1659.55,
+                "y2": 475.09
+            }
+        },
+        {
+            "frame": "frame_000081.jpg",
+            "timestamp_frame_index": 81,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3533,
+            "bounding_box": {
+                "x1": 1181.06,
+                "y1": 370.58,
+                "x2": 1228.53,
+                "y2": 483.25
+            }
+        },
+        {
+            "frame": "frame_000082.jpg",
+            "timestamp_frame_index": 82,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.743,
+            "bounding_box": {
+                "x1": 1317.58,
+                "y1": 570.46,
+                "x2": 1446.61,
+                "y2": 854.05
+            }
+        },
+        {
+            "frame": "frame_000082.jpg",
+            "timestamp_frame_index": 82,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6214,
+            "bounding_box": {
+                "x1": 1514.13,
+                "y1": 269.65,
+                "x2": 1616.4,
+                "y2": 501.47
+            }
+        },
+        {
+            "frame": "frame_000082.jpg",
+            "timestamp_frame_index": 82,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5832,
+            "bounding_box": {
+                "x1": 1339.22,
+                "y1": 276.35,
+                "x2": 1431.23,
+                "y2": 501.96
+            }
+        },
+        {
+            "frame": "frame_000082.jpg",
+            "timestamp_frame_index": 82,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5096,
+            "bounding_box": {
+                "x1": 1513.46,
+                "y1": 585.89,
+                "x2": 1596.74,
+                "y2": 796.3
+            }
+        },
+        {
+            "frame": "frame_000082.jpg",
+            "timestamp_frame_index": 82,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4592,
+            "bounding_box": {
+                "x1": 1293.5,
+                "y1": 292.33,
+                "x2": 1351.34,
+                "y2": 487.32
+            }
+        },
+        {
+            "frame": "frame_000082.jpg",
+            "timestamp_frame_index": 82,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4184,
+            "bounding_box": {
+                "x1": 1470.09,
+                "y1": 585.9,
+                "x2": 1524.21,
+                "y2": 742.21
+            }
+        },
+        {
+            "frame": "frame_000082.jpg",
+            "timestamp_frame_index": 82,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4112,
+            "bounding_box": {
+                "x1": 1600.68,
+                "y1": 291.18,
+                "x2": 1659.52,
+                "y2": 475.08
+            }
+        },
+        {
+            "frame": "frame_000082.jpg",
+            "timestamp_frame_index": 82,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3535,
+            "bounding_box": {
+                "x1": 1181.08,
+                "y1": 370.58,
+                "x2": 1228.53,
+                "y2": 483.24
+            }
+        },
+        {
+            "frame": "frame_000083.jpg",
+            "timestamp_frame_index": 83,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.743,
+            "bounding_box": {
+                "x1": 1317.58,
+                "y1": 570.48,
+                "x2": 1446.6,
+                "y2": 854.05
+            }
+        },
+        {
+            "frame": "frame_000083.jpg",
+            "timestamp_frame_index": 83,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6214,
+            "bounding_box": {
+                "x1": 1514.06,
+                "y1": 269.58,
+                "x2": 1616.39,
+                "y2": 501.48
+            }
+        },
+        {
+            "frame": "frame_000083.jpg",
+            "timestamp_frame_index": 83,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5827,
+            "bounding_box": {
+                "x1": 1339.21,
+                "y1": 276.36,
+                "x2": 1431.25,
+                "y2": 501.96
+            }
+        },
+        {
+            "frame": "frame_000083.jpg",
+            "timestamp_frame_index": 83,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5083,
+            "bounding_box": {
+                "x1": 1513.47,
+                "y1": 585.91,
+                "x2": 1596.72,
+                "y2": 796.3
+            }
+        },
+        {
+            "frame": "frame_000083.jpg",
+            "timestamp_frame_index": 83,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4587,
+            "bounding_box": {
+                "x1": 1293.51,
+                "y1": 292.34,
+                "x2": 1351.34,
+                "y2": 487.32
+            }
+        },
+        {
+            "frame": "frame_000083.jpg",
+            "timestamp_frame_index": 83,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4191,
+            "bounding_box": {
+                "x1": 1470.07,
+                "y1": 585.88,
+                "x2": 1524.2,
+                "y2": 742.2
+            }
+        },
+        {
+            "frame": "frame_000083.jpg",
+            "timestamp_frame_index": 83,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4096,
+            "bounding_box": {
+                "x1": 1600.67,
+                "y1": 291.16,
+                "x2": 1659.56,
+                "y2": 475.07
+            }
+        },
+        {
+            "frame": "frame_000083.jpg",
+            "timestamp_frame_index": 83,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3555,
+            "bounding_box": {
+                "x1": 1181.08,
+                "y1": 370.57,
+                "x2": 1228.53,
+                "y2": 483.24
+            }
+        },
+        {
+            "frame": "frame_000084.jpg",
+            "timestamp_frame_index": 84,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7426,
+            "bounding_box": {
+                "x1": 1317.58,
+                "y1": 570.47,
+                "x2": 1446.6,
+                "y2": 854.05
+            }
+        },
+        {
+            "frame": "frame_000084.jpg",
+            "timestamp_frame_index": 84,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6216,
+            "bounding_box": {
+                "x1": 1514.05,
+                "y1": 269.59,
+                "x2": 1616.43,
+                "y2": 501.47
+            }
+        },
+        {
+            "frame": "frame_000084.jpg",
+            "timestamp_frame_index": 84,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5846,
+            "bounding_box": {
+                "x1": 1339.22,
+                "y1": 276.33,
+                "x2": 1431.31,
+                "y2": 501.95
+            }
+        },
+        {
+            "frame": "frame_000084.jpg",
+            "timestamp_frame_index": 84,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5065,
+            "bounding_box": {
+                "x1": 1513.42,
+                "y1": 585.94,
+                "x2": 1596.43,
+                "y2": 796.3
+            }
+        },
+        {
+            "frame": "frame_000084.jpg",
+            "timestamp_frame_index": 84,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4583,
+            "bounding_box": {
+                "x1": 1293.49,
+                "y1": 292.31,
+                "x2": 1351.39,
+                "y2": 487.33
+            }
+        },
+        {
+            "frame": "frame_000084.jpg",
+            "timestamp_frame_index": 84,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4181,
+            "bounding_box": {
+                "x1": 1470.07,
+                "y1": 585.89,
+                "x2": 1524.19,
+                "y2": 742.21
+            }
+        },
+        {
+            "frame": "frame_000084.jpg",
+            "timestamp_frame_index": 84,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4104,
+            "bounding_box": {
+                "x1": 1600.64,
+                "y1": 291.19,
+                "x2": 1659.55,
+                "y2": 475.09
+            }
+        },
+        {
+            "frame": "frame_000084.jpg",
+            "timestamp_frame_index": 84,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3509,
+            "bounding_box": {
+                "x1": 1181.09,
+                "y1": 370.64,
+                "x2": 1228.54,
+                "y2": 483.24
+            }
+        },
+        {
+            "frame": "frame_000085.jpg",
+            "timestamp_frame_index": 85,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7338,
+            "bounding_box": {
+                "x1": 1187.09,
+                "y1": 393.94,
+                "x2": 1506.41,
+                "y2": 772.03
+            }
+        },
+        {
+            "frame": "frame_000086.jpg",
+            "timestamp_frame_index": 86,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7608,
+            "bounding_box": {
+                "x1": 976.69,
+                "y1": 577.2,
+                "x2": 1158.78,
+                "y2": 816.73
+            }
+        },
+        {
+            "frame": "frame_000086.jpg",
+            "timestamp_frame_index": 86,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6294,
+            "bounding_box": {
+                "x1": 1233.51,
+                "y1": 394.38,
+                "x2": 1597.28,
+                "y2": 761.15
+            }
+        },
+        {
+            "frame": "frame_000086.jpg",
+            "timestamp_frame_index": 86,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3658,
+            "bounding_box": {
+                "x1": 1186.8,
+                "y1": 551.76,
+                "x2": 1266.72,
+                "y2": 768.0
+            }
+        },
+        {
+            "frame": "frame_000087.jpg",
+            "timestamp_frame_index": 87,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7585,
+            "bounding_box": {
+                "x1": 976.68,
+                "y1": 577.12,
+                "x2": 1158.87,
+                "y2": 816.72
+            }
+        },
+        {
+            "frame": "frame_000087.jpg",
+            "timestamp_frame_index": 87,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6292,
+            "bounding_box": {
+                "x1": 1234.0,
+                "y1": 394.42,
+                "x2": 1597.3,
+                "y2": 761.18
+            }
+        },
+        {
+            "frame": "frame_000087.jpg",
+            "timestamp_frame_index": 87,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3645,
+            "bounding_box": {
+                "x1": 1187.15,
+                "y1": 551.8,
+                "x2": 1266.66,
+                "y2": 768.02
+            }
+        },
+        {
+            "frame": "frame_000088.jpg",
+            "timestamp_frame_index": 88,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.759,
+            "bounding_box": {
+                "x1": 976.66,
+                "y1": 577.25,
+                "x2": 1158.5,
+                "y2": 816.75
+            }
+        },
+        {
+            "frame": "frame_000088.jpg",
+            "timestamp_frame_index": 88,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6281,
+            "bounding_box": {
+                "x1": 1232.64,
+                "y1": 394.42,
+                "x2": 1597.34,
+                "y2": 761.31
+            }
+        },
+        {
+            "frame": "frame_000088.jpg",
+            "timestamp_frame_index": 88,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.3643,
+            "bounding_box": {
+                "x1": 1187.21,
+                "y1": 551.82,
+                "x2": 1266.55,
+                "y2": 768.03
+            }
+        },
+        {
+            "frame": "frame_000089.jpg",
+            "timestamp_frame_index": 89,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7473,
+            "bounding_box": {
+                "x1": 976.57,
+                "y1": 576.57,
+                "x2": 1158.02,
+                "y2": 816.75
+            }
+        },
+        {
+            "frame": "frame_000089.jpg",
+            "timestamp_frame_index": 89,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6146,
+            "bounding_box": {
+                "x1": 1226.81,
+                "y1": 394.23,
+                "x2": 1599.39,
+                "y2": 761.5
+            }
+        },
+        {
+            "frame": "frame_000090.jpg",
+            "timestamp_frame_index": 90,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7451,
+            "bounding_box": {
+                "x1": 976.59,
+                "y1": 576.61,
+                "x2": 1157.86,
+                "y2": 816.71
+            }
+        },
+        {
+            "frame": "frame_000090.jpg",
+            "timestamp_frame_index": 90,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6128,
+            "bounding_box": {
+                "x1": 1226.24,
+                "y1": 395.21,
+                "x2": 1598.98,
+                "y2": 761.13
+            }
+        },
+        {
+            "frame": "frame_000091.jpg",
+            "timestamp_frame_index": 91,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.7473,
+            "bounding_box": {
+                "x1": 976.57,
+                "y1": 576.61,
+                "x2": 1157.67,
+                "y2": 816.7
+            }
+        },
+        {
+            "frame": "frame_000091.jpg",
+            "timestamp_frame_index": 91,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.6123,
+            "bounding_box": {
+                "x1": 1226.65,
+                "y1": 394.22,
+                "x2": 1599.05,
+                "y2": 761.58
+            }
+        },
+        {
+            "frame": "frame_000092.jpg",
+            "timestamp_frame_index": 92,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.5306,
+            "bounding_box": {
+                "x1": 1248.07,
+                "y1": 394.53,
+                "x2": 1512.46,
+                "y2": 624.37
+            }
+        },
+        {
+            "frame": "frame_000100.jpg",
+            "timestamp_frame_index": 100,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4335,
+            "bounding_box": {
+                "x1": 1261.97,
+                "y1": 593.1,
+                "x2": 1401.73,
+                "y2": 699.3
+            }
+        },
+        {
+            "frame": "frame_000101.jpg",
+            "timestamp_frame_index": 101,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4371,
+            "bounding_box": {
+                "x1": 1262.01,
+                "y1": 593.17,
+                "x2": 1401.67,
+                "y2": 699.28
+            }
+        },
+        {
+            "frame": "frame_000102.jpg",
+            "timestamp_frame_index": 102,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.429,
+            "bounding_box": {
+                "x1": 1261.96,
+                "y1": 593.17,
+                "x2": 1401.72,
+                "y2": 699.29
+            }
+        },
+        {
+            "frame": "frame_000103.jpg",
+            "timestamp_frame_index": 103,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4196,
+            "bounding_box": {
+                "x1": 1262.01,
+                "y1": 593.2,
+                "x2": 1402.09,
+                "y2": 699.33
+            }
+        },
+        {
+            "frame": "frame_000104.jpg",
+            "timestamp_frame_index": 104,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4207,
+            "bounding_box": {
+                "x1": 1262.01,
+                "y1": 593.21,
+                "x2": 1402.07,
+                "y2": 699.32
+            }
+        },
+        {
+            "frame": "frame_000105.jpg",
+            "timestamp_frame_index": 105,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.4201,
+            "bounding_box": {
+                "x1": 1261.99,
+                "y1": 593.25,
+                "x2": 1402.09,
+                "y2": 699.33
+            }
+        },
+        {
+            "frame": "frame_000120.jpg",
+            "timestamp_frame_index": 120,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9165,
+            "bounding_box": {
+                "x1": 1258.45,
+                "y1": 388.91,
+                "x2": 1778.75,
+                "y2": 819.42
+            }
+        },
+        {
+            "frame": "frame_000121.jpg",
+            "timestamp_frame_index": 121,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.925,
+            "bounding_box": {
+                "x1": 1258.61,
+                "y1": 388.14,
+                "x2": 1782.06,
+                "y2": 817.62
+            }
+        },
+        {
+            "frame": "frame_000122.jpg",
+            "timestamp_frame_index": 122,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.925,
+            "bounding_box": {
+                "x1": 1258.61,
+                "y1": 388.13,
+                "x2": 1782.06,
+                "y2": 817.63
+            }
+        },
+        {
+            "frame": "frame_000123.jpg",
+            "timestamp_frame_index": 123,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.925,
+            "bounding_box": {
+                "x1": 1258.61,
+                "y1": 388.13,
+                "x2": 1782.06,
+                "y2": 817.63
+            }
+        },
+        {
+            "frame": "frame_000124.jpg",
+            "timestamp_frame_index": 124,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.925,
+            "bounding_box": {
+                "x1": 1258.61,
+                "y1": 388.13,
+                "x2": 1782.06,
+                "y2": 817.63
+            }
+        },
+        {
+            "frame": "frame_000125.jpg",
+            "timestamp_frame_index": 125,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.9249,
+            "bounding_box": {
+                "x1": 1258.61,
+                "y1": 388.13,
+                "x2": 1782.11,
+                "y2": 817.59
+            }
+        },
+        {
+            "frame": "frame_000126.jpg",
+            "timestamp_frame_index": 126,
+            "class_id": 0,
+            "class_name": "person",
+            "confidence": 0.925,
+            "bounding_box": {
+                "x1": 1258.3,
+                "y1": 388.04,
+                "x2": 1782.3,
+                "y2": 817.49
+            }
+        }
+    ],
+    "errors": []
+}

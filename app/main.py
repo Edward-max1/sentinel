@@ -18,6 +18,7 @@ app.add_middleware(
     allow_headers=["*"]
 )
 
+
 THREAT_CATEGORIES = [
     "Fighting and violence",
     "Dangerous objects",

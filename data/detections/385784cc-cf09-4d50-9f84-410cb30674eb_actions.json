@@ -1,0 +1,2997 @@
+{
+    "video_id": "385784cc-cf09-4d50-9f84-410cb30674eb",
+    "analysis_type": "pose_and_motion_action_indicators",
+    "frames_analysed": 126,
+    "candidate_events_count": 131,
+    "candidate_events": [
+        {
+            "track_id": null,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 7.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id": 2,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 8.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id": 2,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 9.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 7,
+            "center_distance_pixels": 207.33,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 9.0
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 8,
+            "center_distance_pixels": 176.33,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 9.0
+        },
+        {
+            "track_id_a": 3,
+            "track_id_b": 7,
+            "center_distance_pixels": 134.18,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 9.0
+        },
+        {
+            "track_id_a": 4,
+            "track_id_b": 5,
+            "center_distance_pixels": 135.1,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 9.0
+        },
+        {
+            "track_id_a": 5,
+            "track_id_b": 6,
+            "center_distance_pixels": 100.74,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 9.0
+        },
+        {
+            "track_id_a": 7,
+            "track_id_b": 8,
+            "center_distance_pixels": 81.39,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 9.0
+        },
+        {
+            "track_id": 2,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 10.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 7,
+            "center_distance_pixels": 208.82,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 10.0
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 8,
+            "center_distance_pixels": 177.44,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 10.0
+        },
+        {
+            "track_id_a": 3,
+            "track_id_b": 7,
+            "center_distance_pixels": 112.57,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 10.0
+        },
+        {
+            "track_id_a": 4,
+            "track_id_b": 5,
+            "center_distance_pixels": 135.35,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 10.0
+        },
+        {
+            "track_id_a": 5,
+            "track_id_b": 6,
+            "center_distance_pixels": 100.87,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 10.0
+        },
+        {
+            "track_id_a": 7,
+            "track_id_b": 8,
+            "center_distance_pixels": 81.29,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 10.0
+        },
+        {
+            "track_id": 2,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 11.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 7,
+            "center_distance_pixels": 209.18,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 11.0
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 8,
+            "center_distance_pixels": 177.73,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 11.0
+        },
+        {
+            "track_id_a": 3,
+            "track_id_b": 7,
+            "center_distance_pixels": 105.9,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 11.0
+        },
+        {
+            "track_id_a": 4,
+            "track_id_b": 5,
+            "center_distance_pixels": 135.41,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 11.0
+        },
+        {
+            "track_id_a": 5,
+            "track_id_b": 6,
+            "center_distance_pixels": 100.94,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 11.0
+        },
+        {
+            "track_id_a": 7,
+            "track_id_b": 8,
+            "center_distance_pixels": 81.28,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 11.0
+        },
+        {
+            "track_id": 2,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 12.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 7,
+            "center_distance_pixels": 209.22,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 12.0
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 8,
+            "center_distance_pixels": 177.78,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 12.0
+        },
+        {
+            "track_id_a": 3,
+            "track_id_b": 7,
+            "center_distance_pixels": 104.13,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 12.0
+        },
+        {
+            "track_id_a": 4,
+            "track_id_b": 5,
+            "center_distance_pixels": 135.43,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 12.0
+        },
+        {
+            "track_id_a": 5,
+            "track_id_b": 6,
+            "center_distance_pixels": 100.96,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 12.0
+        },
+        {
+            "track_id_a": 7,
+            "track_id_b": 8,
+            "center_distance_pixels": 81.28,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 12.0
+        },
+        {
+            "track_id": 2,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 13.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 7,
+            "center_distance_pixels": 209.17,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 13.0
+        },
+        {
+            "track_id_a": 2,
+            "track_id_b": 8,
+            "center_distance_pixels": 177.74,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 13.0
+        },
+        {
+            "track_id_a": 3,
+            "track_id_b": 7,
+            "center_distance_pixels": 103.91,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 13.0
+        },
+        {
+            "track_id_a": 4,
+            "track_id_b": 5,
+            "center_distance_pixels": 135.43,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 13.0
+        },
+        {
+            "track_id_a": 5,
+            "track_id_b": 6,
+            "center_distance_pixels": 100.93,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 13.0
+        },
+        {
+            "track_id_a": 7,
+            "track_id_b": 8,
+            "center_distance_pixels": 81.27,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 13.0
+        },
+        {
+            "track_id_a": 9,
+            "track_id_b": 14,
+            "center_distance_pixels": 64.33,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 16.0
+        },
+        {
+            "track_id_a": 10,
+            "track_id_b": 15,
+            "center_distance_pixels": 56.67,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 16.0
+        },
+        {
+            "track_id_a": 11,
+            "track_id_b": 12,
+            "center_distance_pixels": 62.91,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 16.0
+        },
+        {
+            "track_id_a": 13,
+            "track_id_b": 15,
+            "center_distance_pixels": 71.0,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 16.0
+        },
+        {
+            "track_id_a": 13,
+            "track_id_b": 6,
+            "center_distance_pixels": 63.16,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 16.0
+        },
+        {
+            "track_id_a": 9,
+            "track_id_b": 14,
+            "center_distance_pixels": 64.36,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 17.0
+        },
+        {
+            "track_id_a": 10,
+            "track_id_b": 15,
+            "center_distance_pixels": 56.67,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 17.0
+        },
+        {
+            "track_id_a": 11,
+            "track_id_b": 12,
+            "center_distance_pixels": 62.91,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 17.0
+        },
+        {
+            "track_id_a": 13,
+            "track_id_b": 15,
+            "center_distance_pixels": 70.99,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 17.0
+        },
+        {
+            "track_id_a": 13,
+            "track_id_b": 6,
+            "center_distance_pixels": 63.4,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 17.0
+        },
+        {
+            "track_id_a": 9,
+            "track_id_b": 14,
+            "center_distance_pixels": 64.34,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 18.0
+        },
+        {
+            "track_id_a": 10,
+            "track_id_b": 15,
+            "center_distance_pixels": 56.66,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 18.0
+        },
+        {
+            "track_id_a": 11,
+            "track_id_b": 12,
+            "center_distance_pixels": 62.93,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 18.0
+        },
+        {
+            "track_id_a": 13,
+            "track_id_b": 15,
+            "center_distance_pixels": 71.01,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 18.0
+        },
+        {
+            "track_id_a": 13,
+            "track_id_b": 6,
+            "center_distance_pixels": 63.47,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 18.0
+        },
+        {
+            "track_id_a": 9,
+            "track_id_b": 14,
+            "center_distance_pixels": 64.77,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 19.0
+        },
+        {
+            "track_id_a": 11,
+            "track_id_b": 12,
+            "center_distance_pixels": 62.84,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 19.0
+        },
+        {
+            "track_id_a": 13,
+            "track_id_b": 6,
+            "center_distance_pixels": 63.96,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 19.0
+        },
+        {
+            "track_id_a": 9,
+            "track_id_b": 14,
+            "center_distance_pixels": 64.92,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 20.0
+        },
+        {
+            "track_id_a": 11,
+            "track_id_b": 12,
+            "center_distance_pixels": 62.78,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 20.0
+        },
+        {
+            "track_id_a": 13,
+            "track_id_b": 6,
+            "center_distance_pixels": 63.99,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 20.0
+        },
+        {
+            "track_id": null,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 21.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 2,
+            "event_type": "sudden_acceleration",
+            "timestamp_seconds": 28.0,
+            "description": "Movement indicator inherited from behaviour analysis.",
+            "review_required": true
+        },
+        {
+            "track_id": null,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 56.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 57.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 58.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 59.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 60.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 61.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 62.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 63.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": null,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 70.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 71.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 23,
+            "track_id_b": 24,
+            "center_distance_pixels": 135.15,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 71.0
+        },
+        {
+            "track_id": 19,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 72.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 22,
+            "track_id_b": 26,
+            "center_distance_pixels": 134.04,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 72.0
+        },
+        {
+            "track_id_a": 23,
+            "track_id_b": 24,
+            "center_distance_pixels": 135.19,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 72.0
+        },
+        {
+            "track_id_a": 24,
+            "track_id_b": 25,
+            "center_distance_pixels": 100.3,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 72.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 27,
+            "center_distance_pixels": 81.91,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 72.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 19,
+            "center_distance_pixels": 206.44,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 72.0
+        },
+        {
+            "track_id_a": 27,
+            "track_id_b": 19,
+            "center_distance_pixels": 175.68,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 72.0
+        },
+        {
+            "track_id": 19,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 73.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 22,
+            "track_id_b": 26,
+            "center_distance_pixels": 134.12,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 73.0
+        },
+        {
+            "track_id_a": 23,
+            "track_id_b": 24,
+            "center_distance_pixels": 135.23,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 73.0
+        },
+        {
+            "track_id_a": 24,
+            "track_id_b": 25,
+            "center_distance_pixels": 100.53,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 73.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 27,
+            "center_distance_pixels": 81.91,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 73.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 19,
+            "center_distance_pixels": 203.63,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 73.0
+        },
+        {
+            "track_id_a": 27,
+            "track_id_b": 19,
+            "center_distance_pixels": 174.34,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 73.0
+        },
+        {
+            "track_id": 19,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 74.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 22,
+            "track_id_b": 26,
+            "center_distance_pixels": 113.36,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 74.0
+        },
+        {
+            "track_id_a": 23,
+            "track_id_b": 24,
+            "center_distance_pixels": 135.37,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 74.0
+        },
+        {
+            "track_id_a": 24,
+            "track_id_b": 25,
+            "center_distance_pixels": 100.62,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 74.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 27,
+            "center_distance_pixels": 81.4,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 74.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 19,
+            "center_distance_pixels": 202.49,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 74.0
+        },
+        {
+            "track_id_a": 27,
+            "track_id_b": 19,
+            "center_distance_pixels": 174.29,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 74.0
+        },
+        {
+            "track_id": 19,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 75.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 22,
+            "track_id_b": 26,
+            "center_distance_pixels": 106.66,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 75.0
+        },
+        {
+            "track_id_a": 23,
+            "track_id_b": 24,
+            "center_distance_pixels": 135.4,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 75.0
+        },
+        {
+            "track_id_a": 24,
+            "track_id_b": 25,
+            "center_distance_pixels": 100.88,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 75.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 27,
+            "center_distance_pixels": 81.26,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 75.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 19,
+            "center_distance_pixels": 202.46,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 75.0
+        },
+        {
+            "track_id_a": 27,
+            "track_id_b": 19,
+            "center_distance_pixels": 174.46,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 75.0
+        },
+        {
+            "track_id": 19,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 76.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 22,
+            "track_id_b": 26,
+            "center_distance_pixels": 104.64,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 76.0
+        },
+        {
+            "track_id_a": 23,
+            "track_id_b": 24,
+            "center_distance_pixels": 135.41,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 76.0
+        },
+        {
+            "track_id_a": 24,
+            "track_id_b": 25,
+            "center_distance_pixels": 100.93,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 76.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 27,
+            "center_distance_pixels": 81.23,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 76.0
+        },
+        {
+            "track_id_a": 26,
+            "track_id_b": 19,
+            "center_distance_pixels": 202.84,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 76.0
+        },
+        {
+            "track_id_a": 27,
+            "track_id_b": 19,
+            "center_distance_pixels": 174.68,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 76.0
+        },
+        {
+            "track_id": null,
+            "event_type": "raised_arm_posture",
+            "timestamp_seconds": 77.0,
+            "raised_arms": [
+                "right"
+            ],
+            "description": "One or both wrists appear above their corresponding shoulders.",
+            "review_required": true
+        },
+        {
+            "track_id_a": 28,
+            "track_id_b": 33,
+            "center_distance_pixels": 64.79,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 79.0
+        },
+        {
+            "track_id_a": 30,
+            "track_id_b": 31,
+            "center_distance_pixels": 62.76,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 79.0
+        },
+        {
+            "track_id_a": 32,
+            "track_id_b": 25,
+            "center_distance_pixels": 63.89,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 79.0
+        },
+        {
+            "track_id_a": 28,
+            "track_id_b": 33,
+            "center_distance_pixels": 64.89,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 80.0
+        },
+        {
+            "track_id_a": 30,
+            "track_id_b": 31,
+            "center_distance_pixels": 62.82,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 80.0
+        },
+        {
+            "track_id_a": 32,
+            "track_id_b": 25,
+            "center_distance_pixels": 64.2,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 80.0
+        },
+        {
+            "track_id_a": 28,
+            "track_id_b": 33,
+            "center_distance_pixels": 64.9,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 81.0
+        },
+        {
+            "track_id_a": 30,
+            "track_id_b": 31,
+            "center_distance_pixels": 62.81,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 81.0
+        },
+        {
+            "track_id_a": 32,
+            "track_id_b": 25,
+            "center_distance_pixels": 64.23,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 81.0
+        },
+        {
+            "track_id_a": 28,
+            "track_id_b": 33,
+            "center_distance_pixels": 64.95,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 82.0
+        },
+        {
+            "track_id_a": 30,
+            "track_id_b": 31,
+            "center_distance_pixels": 62.81,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 82.0
+        },
+        {
+            "track_id_a": 32,
+            "track_id_b": 25,
+            "center_distance_pixels": 64.22,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 82.0
+        },
+        {
+            "track_id_a": 28,
+            "track_id_b": 33,
+            "center_distance_pixels": 64.92,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 83.0
+        },
+        {
+            "track_id_a": 30,
+            "track_id_b": 31,
+            "center_distance_pixels": 62.82,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 83.0
+        },
+        {
+            "track_id_a": 32,
+            "track_id_b": 25,
+            "center_distance_pixels": 64.09,
+            "indicator": "close_proximity",
+            "description": "Two tracked people are close together. This does not establish physical conflict.",
+            "review_required": true,
+            "timestamp_seconds": 83.0
+        },
+        {
+            "track_id": null,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 84.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 19,
+            "event_type": "sudden_acceleration",
+            "timestamp_seconds": 91.0,
+            "description": "Movement indicator inherited from behaviour analysis.",
+            "review_required": true
+        },
+        {
+            "track_id": null,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 119.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 38,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 120.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 38,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 121.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 38,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 122.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 38,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 123.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 38,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 124.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        },
+        {
+            "track_id": 38,
+            "event_type": "possible_horizontal_posture",
+            "timestamp_seconds": 125.0,
+            "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+            "review_required": true
+        }
+    ],
+    "frame_results": [
+        {
+            "timestamp_seconds": 0.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 1.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 2.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 3.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 4.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 5.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 6.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 7.0,
+            "action_indicators": [
+                {
+                    "track_id": null,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 7.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 8.0,
+            "action_indicators": [
+                {
+                    "track_id": 2,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 8.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 9.0,
+            "action_indicators": [
+                {
+                    "track_id": 2,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 9.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 207.33,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 9.0
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 176.33,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 9.0
+                },
+                {
+                    "track_id_a": 3,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 134.18,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 9.0
+                },
+                {
+                    "track_id_a": 4,
+                    "track_id_b": 5,
+                    "center_distance_pixels": 135.1,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 9.0
+                },
+                {
+                    "track_id_a": 5,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 100.74,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 9.0
+                },
+                {
+                    "track_id_a": 7,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 81.39,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 9.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 10.0,
+            "action_indicators": [
+                {
+                    "track_id": 2,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 10.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 208.82,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 10.0
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 177.44,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 10.0
+                },
+                {
+                    "track_id_a": 3,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 112.57,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 10.0
+                },
+                {
+                    "track_id_a": 4,
+                    "track_id_b": 5,
+                    "center_distance_pixels": 135.35,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 10.0
+                },
+                {
+                    "track_id_a": 5,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 100.87,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 10.0
+                },
+                {
+                    "track_id_a": 7,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 81.29,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 10.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 11.0,
+            "action_indicators": [
+                {
+                    "track_id": 2,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 11.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 209.18,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 11.0
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 177.73,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 11.0
+                },
+                {
+                    "track_id_a": 3,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 105.9,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 11.0
+                },
+                {
+                    "track_id_a": 4,
+                    "track_id_b": 5,
+                    "center_distance_pixels": 135.41,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 11.0
+                },
+                {
+                    "track_id_a": 5,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 100.94,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 11.0
+                },
+                {
+                    "track_id_a": 7,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 81.28,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 11.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 12.0,
+            "action_indicators": [
+                {
+                    "track_id": 2,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 12.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 209.22,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 12.0
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 177.78,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 12.0
+                },
+                {
+                    "track_id_a": 3,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 104.13,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 12.0
+                },
+                {
+                    "track_id_a": 4,
+                    "track_id_b": 5,
+                    "center_distance_pixels": 135.43,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 12.0
+                },
+                {
+                    "track_id_a": 5,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 100.96,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 12.0
+                },
+                {
+                    "track_id_a": 7,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 81.28,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 12.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 13.0,
+            "action_indicators": [
+                {
+                    "track_id": 2,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 13.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 209.17,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 13.0
+                },
+                {
+                    "track_id_a": 2,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 177.74,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 13.0
+                },
+                {
+                    "track_id_a": 3,
+                    "track_id_b": 7,
+                    "center_distance_pixels": 103.91,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 13.0
+                },
+                {
+                    "track_id_a": 4,
+                    "track_id_b": 5,
+                    "center_distance_pixels": 135.43,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 13.0
+                },
+                {
+                    "track_id_a": 5,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 100.93,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 13.0
+                },
+                {
+                    "track_id_a": 7,
+                    "track_id_b": 8,
+                    "center_distance_pixels": 81.27,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 13.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 14.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 15.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 16.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 9,
+                    "track_id_b": 14,
+                    "center_distance_pixels": 64.33,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 16.0
+                },
+                {
+                    "track_id_a": 10,
+                    "track_id_b": 15,
+                    "center_distance_pixels": 56.67,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 16.0
+                },
+                {
+                    "track_id_a": 11,
+                    "track_id_b": 12,
+                    "center_distance_pixels": 62.91,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 16.0
+                },
+                {
+                    "track_id_a": 13,
+                    "track_id_b": 15,
+                    "center_distance_pixels": 71.0,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 16.0
+                },
+                {
+                    "track_id_a": 13,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 63.16,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 16.0
+                }
+            ],
+            "indicator_count": 5
+        },
+        {
+            "timestamp_seconds": 17.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 9,
+                    "track_id_b": 14,
+                    "center_distance_pixels": 64.36,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 17.0
+                },
+                {
+                    "track_id_a": 10,
+                    "track_id_b": 15,
+                    "center_distance_pixels": 56.67,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 17.0
+                },
+                {
+                    "track_id_a": 11,
+                    "track_id_b": 12,
+                    "center_distance_pixels": 62.91,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 17.0
+                },
+                {
+                    "track_id_a": 13,
+                    "track_id_b": 15,
+                    "center_distance_pixels": 70.99,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 17.0
+                },
+                {
+                    "track_id_a": 13,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 63.4,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 17.0
+                }
+            ],
+            "indicator_count": 5
+        },
+        {
+            "timestamp_seconds": 18.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 9,
+                    "track_id_b": 14,
+                    "center_distance_pixels": 64.34,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 18.0
+                },
+                {
+                    "track_id_a": 10,
+                    "track_id_b": 15,
+                    "center_distance_pixels": 56.66,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 18.0
+                },
+                {
+                    "track_id_a": 11,
+                    "track_id_b": 12,
+                    "center_distance_pixels": 62.93,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 18.0
+                },
+                {
+                    "track_id_a": 13,
+                    "track_id_b": 15,
+                    "center_distance_pixels": 71.01,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 18.0
+                },
+                {
+                    "track_id_a": 13,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 63.47,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 18.0
+                }
+            ],
+            "indicator_count": 5
+        },
+        {
+            "timestamp_seconds": 19.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 9,
+                    "track_id_b": 14,
+                    "center_distance_pixels": 64.77,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 19.0
+                },
+                {
+                    "track_id_a": 11,
+                    "track_id_b": 12,
+                    "center_distance_pixels": 62.84,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 19.0
+                },
+                {
+                    "track_id_a": 13,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 63.96,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 19.0
+                }
+            ],
+            "indicator_count": 3
+        },
+        {
+            "timestamp_seconds": 20.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 9,
+                    "track_id_b": 14,
+                    "center_distance_pixels": 64.92,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 20.0
+                },
+                {
+                    "track_id_a": 11,
+                    "track_id_b": 12,
+                    "center_distance_pixels": 62.78,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 20.0
+                },
+                {
+                    "track_id_a": 13,
+                    "track_id_b": 6,
+                    "center_distance_pixels": 63.99,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 20.0
+                }
+            ],
+            "indicator_count": 3
+        },
+        {
+            "timestamp_seconds": 21.0,
+            "action_indicators": [
+                {
+                    "track_id": null,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 21.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 22.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 23.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 24.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 25.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 26.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 27.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 28.0,
+            "action_indicators": [
+                {
+                    "track_id": 2,
+                    "event_type": "sudden_acceleration",
+                    "timestamp_seconds": 28.0,
+                    "description": "Movement indicator inherited from behaviour analysis.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 29.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 30.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 31.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 32.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 33.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 34.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 35.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 36.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 37.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 38.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 39.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 40.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 41.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 42.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 43.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 44.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 45.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 46.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 47.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 48.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 49.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 50.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 51.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 52.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 53.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 54.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 55.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 56.0,
+            "action_indicators": [
+                {
+                    "track_id": null,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 56.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 57.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 57.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 58.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 58.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 59.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 59.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 60.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 60.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 61.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 61.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 62.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 62.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 63.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 63.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 64.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 65.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 66.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 67.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 68.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 69.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 70.0,
+            "action_indicators": [
+                {
+                    "track_id": null,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 70.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 71.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 71.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 23,
+                    "track_id_b": 24,
+                    "center_distance_pixels": 135.15,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 71.0
+                }
+            ],
+            "indicator_count": 2
+        },
+        {
+            "timestamp_seconds": 72.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 72.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 22,
+                    "track_id_b": 26,
+                    "center_distance_pixels": 134.04,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 72.0
+                },
+                {
+                    "track_id_a": 23,
+                    "track_id_b": 24,
+                    "center_distance_pixels": 135.19,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 72.0
+                },
+                {
+                    "track_id_a": 24,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 100.3,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 72.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 27,
+                    "center_distance_pixels": 81.91,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 72.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 206.44,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 72.0
+                },
+                {
+                    "track_id_a": 27,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 175.68,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 72.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 73.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 73.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 22,
+                    "track_id_b": 26,
+                    "center_distance_pixels": 134.12,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 73.0
+                },
+                {
+                    "track_id_a": 23,
+                    "track_id_b": 24,
+                    "center_distance_pixels": 135.23,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 73.0
+                },
+                {
+                    "track_id_a": 24,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 100.53,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 73.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 27,
+                    "center_distance_pixels": 81.91,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 73.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 203.63,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 73.0
+                },
+                {
+                    "track_id_a": 27,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 174.34,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 73.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 74.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 74.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 22,
+                    "track_id_b": 26,
+                    "center_distance_pixels": 113.36,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 74.0
+                },
+                {
+                    "track_id_a": 23,
+                    "track_id_b": 24,
+                    "center_distance_pixels": 135.37,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 74.0
+                },
+                {
+                    "track_id_a": 24,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 100.62,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 74.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 27,
+                    "center_distance_pixels": 81.4,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 74.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 202.49,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 74.0
+                },
+                {
+                    "track_id_a": 27,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 174.29,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 74.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 75.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 75.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 22,
+                    "track_id_b": 26,
+                    "center_distance_pixels": 106.66,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 75.0
+                },
+                {
+                    "track_id_a": 23,
+                    "track_id_b": 24,
+                    "center_distance_pixels": 135.4,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 75.0
+                },
+                {
+                    "track_id_a": 24,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 100.88,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 75.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 27,
+                    "center_distance_pixels": 81.26,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 75.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 202.46,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 75.0
+                },
+                {
+                    "track_id_a": 27,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 174.46,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 75.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 76.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 76.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                },
+                {
+                    "track_id_a": 22,
+                    "track_id_b": 26,
+                    "center_distance_pixels": 104.64,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 76.0
+                },
+                {
+                    "track_id_a": 23,
+                    "track_id_b": 24,
+                    "center_distance_pixels": 135.41,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 76.0
+                },
+                {
+                    "track_id_a": 24,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 100.93,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 76.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 27,
+                    "center_distance_pixels": 81.23,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 76.0
+                },
+                {
+                    "track_id_a": 26,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 202.84,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 76.0
+                },
+                {
+                    "track_id_a": 27,
+                    "track_id_b": 19,
+                    "center_distance_pixels": 174.68,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 76.0
+                }
+            ],
+            "indicator_count": 7
+        },
+        {
+            "timestamp_seconds": 77.0,
+            "action_indicators": [
+                {
+                    "track_id": null,
+                    "event_type": "raised_arm_posture",
+                    "timestamp_seconds": 77.0,
+                    "raised_arms": [
+                        "right"
+                    ],
+                    "description": "One or both wrists appear above their corresponding shoulders.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 78.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 79.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 28,
+                    "track_id_b": 33,
+                    "center_distance_pixels": 64.79,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 79.0
+                },
+                {
+                    "track_id_a": 30,
+                    "track_id_b": 31,
+                    "center_distance_pixels": 62.76,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 79.0
+                },
+                {
+                    "track_id_a": 32,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 63.89,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 79.0
+                }
+            ],
+            "indicator_count": 3
+        },
+        {
+            "timestamp_seconds": 80.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 28,
+                    "track_id_b": 33,
+                    "center_distance_pixels": 64.89,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 80.0
+                },
+                {
+                    "track_id_a": 30,
+                    "track_id_b": 31,
+                    "center_distance_pixels": 62.82,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 80.0
+                },
+                {
+                    "track_id_a": 32,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 64.2,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 80.0
+                }
+            ],
+            "indicator_count": 3
+        },
+        {
+            "timestamp_seconds": 81.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 28,
+                    "track_id_b": 33,
+                    "center_distance_pixels": 64.9,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 81.0
+                },
+                {
+                    "track_id_a": 30,
+                    "track_id_b": 31,
+                    "center_distance_pixels": 62.81,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 81.0
+                },
+                {
+                    "track_id_a": 32,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 64.23,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 81.0
+                }
+            ],
+            "indicator_count": 3
+        },
+        {
+            "timestamp_seconds": 82.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 28,
+                    "track_id_b": 33,
+                    "center_distance_pixels": 64.95,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 82.0
+                },
+                {
+                    "track_id_a": 30,
+                    "track_id_b": 31,
+                    "center_distance_pixels": 62.81,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 82.0
+                },
+                {
+                    "track_id_a": 32,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 64.22,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 82.0
+                }
+            ],
+            "indicator_count": 3
+        },
+        {
+            "timestamp_seconds": 83.0,
+            "action_indicators": [
+                {
+                    "track_id_a": 28,
+                    "track_id_b": 33,
+                    "center_distance_pixels": 64.92,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 83.0
+                },
+                {
+                    "track_id_a": 30,
+                    "track_id_b": 31,
+                    "center_distance_pixels": 62.82,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 83.0
+                },
+                {
+                    "track_id_a": 32,
+                    "track_id_b": 25,
+                    "center_distance_pixels": 64.09,
+                    "indicator": "close_proximity",
+                    "description": "Two tracked people are close together. This does not establish physical conflict.",
+                    "review_required": true,
+                    "timestamp_seconds": 83.0
+                }
+            ],
+            "indicator_count": 3
+        },
+        {
+            "timestamp_seconds": 84.0,
+            "action_indicators": [
+                {
+                    "track_id": null,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 84.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 85.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 86.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 87.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 88.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 89.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 90.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 91.0,
+            "action_indicators": [
+                {
+                    "track_id": 19,
+                    "event_type": "sudden_acceleration",
+                    "timestamp_seconds": 91.0,
+                    "description": "Movement indicator inherited from behaviour analysis.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 92.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 93.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 94.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 95.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 96.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 97.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 98.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 99.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 100.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 101.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 102.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 103.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 104.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 105.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 106.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 107.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 108.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 109.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 110.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 111.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 112.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 113.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 114.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 115.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 116.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 117.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 118.0,
+            "action_indicators": [],
+            "indicator_count": 0
+        },
+        {
+            "timestamp_seconds": 119.0,
+            "action_indicators": [
+                {
+                    "track_id": null,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 119.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 120.0,
+            "action_indicators": [
+                {
+                    "track_id": 38,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 120.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 121.0,
+            "action_indicators": [
+                {
+                    "track_id": 38,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 121.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 122.0,
+            "action_indicators": [
+                {
+                    "track_id": 38,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 122.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 123.0,
+            "action_indicators": [
+                {
+                    "track_id": 38,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 123.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 124.0,
+            "action_indicators": [
+                {
+                    "track_id": 38,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 124.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        },
+        {
+            "timestamp_seconds": 125.0,
+            "action_indicators": [
+                {
+                    "track_id": 38,
+                    "event_type": "possible_horizontal_posture",
+                    "timestamp_seconds": 125.0,
+                    "description": "The detected body bounding box is wider than it is tall. This may reflect a horizontal posture but needs visual review.",
+                    "review_required": true
+                }
+            ],
+            "indicator_count": 1
+        }
+    ],
+    "important_note": "These are posture and movement indicators, not confirmed actions or proof of threats. Human review is required."
+}
